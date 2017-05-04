@@ -7,4 +7,5 @@
 * 자바스크립트 <abbr title="Document Object Model">DOM</abbr> : **HTML과 관련된 노드 관련 기능들**, HTML 코드를 조작 하는 기능들
 ### jQuery란?
 **자바스크립트 DOM 작업을 쉽게 처리할 수 있게 도와주는 라이브러리**
+
 자바스크립트의 기본 문법 + 자바스크립트 DOM

@@ -53,7 +53,8 @@ DOM이란 웹 화면(document)에 보이는 요소(object)를 조작하는 기�
 ### jQuery가 기본으로 하는 일
 파싱된 DOM 객체에 접근한다.
 
-### 노드(Node)란?
-웹 구성요소의 가장 작은 단위 : 태그 묶음(Element)나 주석 등도 노드<br>
+### DOM의 구조 : 노드(Node)란?
+**웹 구성요소의 가장 작은 단위** : 태그 묶음(Element), 텍스트, 주석 등도 노드
+
 노드간에 부모(Parents)와 자식(Child) 관계를 가지는 트리구조로 생성<br>
 <abbr title="Extensible Markup Language">XML</abbr>도 같은 구조로 되어있음

@@ -16,11 +16,11 @@
 
 ---
 
-### Lesson 02 : DOM 소개와 기능
+## Lesson 02 : DOM 소개와 기능
 
 DOM이란 웹 화면(document)에 보이는 요소(object)를 조작하는 기능
 
-#### DOM 객체의 예
+### DOM 객체의 예
 * Document
 * Element
 * Node

@@ -3,6 +3,7 @@
 ## Lesson 01 : 자바스크립트, DOM, jQuery
 
 ### 자바스크립트의 4요소
+
 * Core 문법 : 프로그래밍 언어의 기본 문법과 유사, 브라우저에 구애받지 않음 (if, for, function 등)
 * Core 라이브러리 : 자바스크립트에서 DOM과 BOM을 제외한 고유한 함수들, 대부분 브라우저에 구애받지 않음(setInterval, Array, Date 등)
 * <abbr title="Browser Object Model">BOM</abbr> : 브라우저 관련 객체들 (Window, Navigator, Location 등)
@@ -16,6 +17,7 @@
 ---
 
 ### Lesson 02 : DOM 소개와 기능
+
 DOM이란 웹 화면(document)에 보이는 요소(object)를 조작하는 기능
 
 #### DOM 객체의 예

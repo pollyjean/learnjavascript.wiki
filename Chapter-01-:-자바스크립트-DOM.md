@@ -13,6 +13,8 @@
 
 기본 문법 + DOM
 
+---
+
 ### Lesson 02 : DOM 소개와 기능
 DOM이란 웹 화면(document)에 보이는 요소(object)를 조작하는 기능
 

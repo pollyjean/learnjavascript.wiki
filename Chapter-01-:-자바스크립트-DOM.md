@@ -30,6 +30,9 @@ DOM이란 웹 화면(document)에 보이는 요소를 조작하는 기능
 * Text
 * HTMLAnchorElement, HTMLParagraphElement, HTMLDivElement...
 
+#### 객체 object란?
+하나 이상의 독립적인 목적을 가진 기능의 덩어리(단위)
+
 ---
 
 ## Lesson 03 : DOM 구조

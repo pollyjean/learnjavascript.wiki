@@ -100,6 +100,6 @@ jQuery 객체
 $() 함수 내부에 prototype으로 많은 기능이 추가된 라이브러리
 
 $()는 한번 호출할 때마다 내부에서 루프 돌기 때문에 변수로 저장해 사용하는 것을 권장
-`var $this = $(this)`
-`$this.text('test');`
-`$this.css('color', 'red');`
+`var $this = $(this)
+$this.text('test');
+$this.css('color', 'red');`

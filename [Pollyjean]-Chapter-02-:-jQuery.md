@@ -13,7 +13,7 @@ jQuery는 언어가 아니라 주로 DOM을 다루는 자바스크립트 라이�
 * 다양한 플러그인 (필요한 기능 대부분 - 있는 거 잘 쓰자)
 * 애니메이션 등 다양한 효과
 
-### jQuery 세부 기능
+### jQuery 세부 기능 ([jQuery API Document](https://api.jquery.com/) 목차와 동일)
 * 코어
 * 선택
 * 조작

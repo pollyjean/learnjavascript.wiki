@@ -39,6 +39,16 @@ jQuery가 아닌 DOM으로 변환<br>
 
 ### 순차적으로 찾은 노드 접근하기
 
+``
+$('div').each(function(index, element){
+  console.log(index);
+  console.log($(element).text());
+  console.log($(this));
+});
+``
+
+찾은 'div'의 갯수 만큼 실행을 반복(예: 10개면 10번 반복), index는 n번째의 순서값 전달, element는 n번째의 DOM객체, this는 해당 횟수의 DOM객체를 의미 (element와 this 값은 동일)
+
 ### 찾은 노드 중에 특정 노드만 찾기
 
 결과값 : jQuery객체

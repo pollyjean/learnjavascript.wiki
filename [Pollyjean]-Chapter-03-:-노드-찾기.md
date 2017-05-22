@@ -31,8 +31,8 @@ CSS 선택자로 찾기 때문에 CSS 문법을 어느정도 알아야 한다
 
 ### 자바스크립트 DOM 객체 접근하기
 
-`$('.classname').get(0);` 또는<br>
-`$('.classname')[0]`
+`$('.classname').get(0);` (메소드로 접근) 또는<br>
+`$('.classname')[0]` (배열로 접근)
 
 jQuery가 아닌 DOM으로 변환<br>
 결과값 : DOM객체

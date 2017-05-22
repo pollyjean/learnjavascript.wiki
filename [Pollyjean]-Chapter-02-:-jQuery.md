@@ -87,12 +87,12 @@ $('div'); == 함수이름(매개변수)
 jQuery 객체
 
 ### $() 내부의 메서드 구조
-<code>$(A).B();</code>
+`$(A).B();`
 1. $(A)는 노드 A를 검색
 2. $(A)의 리턴값은 jQuery [(API 문서)](http://api.jquery.com/jquery/)
 3. $(A)의 리턴값을 받아 B()에 전달
 
-<code>$(A).B().C().D()...;</code><br>
+`$(A).B().C().D()...;`<br>
 .(dot)으로 연결하면 순서대로($(A), B, C, D...) 메소드를 실행하고 리턴값을 전달함<br>
 내부 매서드는 리턴값이 다를 수 있음(jQuery, 문자열, 숫자, 배열 등)
 
@@ -100,6 +100,6 @@ jQuery 객체
 $() 함수 내부에 prototype으로 많은 기능이 추가된 라이브러리
 
 $()는 한번 호출할 때마다 내부에서 루프 돌기 때문에 변수로 저장해 사용하는 것을 권장
-`var $this = $(this)
-$this.text('test');
-$this.css('color', 'red');`
+`var $this = $(this);`<br>
+`$this.text('test');`<br>
+`$this.css('color', 'red');`

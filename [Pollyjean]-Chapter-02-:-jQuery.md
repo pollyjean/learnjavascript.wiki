@@ -8,9 +8,9 @@
 jQuery는 언어가 아니라 주로 DOM을 다루는 자바스크립트 라이브러리이다.
 
 ### jQuery 4대 기능
-* 쉬운 DOM 조작
-* 쉬운 AJAX 사용 (XML, CSV, JSON 등 서버에서 받은 데이터를 DOM과 연계)
-* 다양한 플러그인 (필요한 기능 대부분 - 있는 거 잘 쓰자)
+* 쉬운 DOM 조작 : jQuery가 첫번째 하는 일
+* 쉬운 AJAX 사용 : XML, CSV, JSON 등 서버에서 받은 데이터를 DOM과 연계
+* 다양한 플러그인 : 필요한 기능 대부분 있다 - 있는 거 찾아 잘 쓰자
 * 애니메이션 등 다양한 효과
 
 ### jQuery 세부 기능 ([jQuery API Document](https://api.jquery.com/) 목차와 거의 동일)

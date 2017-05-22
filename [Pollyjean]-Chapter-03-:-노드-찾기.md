@@ -40,27 +40,35 @@ jQuery가 아닌 DOM으로 변환<br>
 ### 순차적으로 찾은 노드 접근하기
 
 ``
-$('div').each(function(index, element){
+$('div').each(function(index){
   console.log(index);
-  console.log($(element).text());
   console.log($(this));
 });
 ``
 
-찾은 'div'의 갯수 만큼 실행을 반복(예: 10개면 10번 반복), index는 n번째의 순서값 전달, element는 n번째의 DOM객체, this는 해당 횟수의 DOM객체를 의미 (element와 this 값은 동일)
+찾은 'div'의 갯수 만큼 실행을 반복(예: 10개면 10번 반복), index는 n번째의 순서값 전달, this는 n번째 DOM객체
 
-### 찾은 노드 중에 특정 노드만 찾기
+### 찾은 노드 중에 특정 노드만 찾기 (찾아서 걸러내기)
+
+`$('div').filter('.classname');`
 
 결과값 : jQuery객체
 
-### 찾은 노드의 자식 중 특정 노드 찾기
+### 찾은 노드의 자식,손자 중 특정 노드 찾기 (자식 노드 중에서 찾기)
+
+`$('div').find('li');`
 
 (결과값 : jQuery객체)
 
 ### 인덱스 값 구하기
 
+`$('div').eq(0).index();` : 결과는 당연히 0<br>
+`var $img=$('img');$img.click(function(){console.log($img.index(this))});` : 페이지 내 클릭한 이미지 순서값을 구함
+
+각 아이템에서 클릭 순서 구할 때 많이 사용
+
 (결과값 : 숫자)
 
 --- 
 
-## Lesson 03
+## Lesson 03 : 자식 노드 찾기

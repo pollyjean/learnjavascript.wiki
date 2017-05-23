@@ -76,16 +76,29 @@ $('div').each(function(index){
 * 자식노드 : 바로 하위 노드(들)
 * 자손노드 : 모든 하위 노드(들)
 
+엄밀히 말하면 jQuery는 대부분 태그(HTML엘리먼트)만 찾아줌
+
 ### 모든 자식 노드 찾기
 
-`$(div).children()`<br>
+`$('div').children()`<br>
 `$('ul').eq(0).children().each(function(){console.log($(this).html())})` : 첫 번째 리스트의 li를 출력
 
 모든 자식의 태그(HTML엘리먼트) 노드만 구한다 (전체 자식 노드는 `contents()`)
 
 ### 특정 자식 노드 찾기
 
+`$('div').children('p')`
+
+`find('p')`는 모든 자손 노드 중에서, `children('p')`는 자식 노드에서 찾음
+
 ### 첫 번째 자식 노드 찾기
+
+``
+$('div').children().first();
+$('div`).children().eq(0);
+$('div').children(':first');
+$('div').children(':eq(0)');
+``
 
 ### 마지막 자식 노드 찾기
 

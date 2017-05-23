@@ -81,7 +81,7 @@ $('div').each(function(index){
 `$(div).children()`<br>
 `$('ul').eq(0).children().each(function(){console.log($(this).html())})` : 첫 번째 리스트의 li를 출력
 
-모든 자식의 태그(엘리먼트) 노드만 구한다 (전체 자식 노드는 `contents()`)
+모든 자식의 태그(HTML엘리먼트) 노드만 구한다 (전체 자식 노드는 `contents()`)
 
 ### 특정 자식 노드 찾기
 

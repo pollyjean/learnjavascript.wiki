@@ -94,11 +94,14 @@ $('div').each(function(index){
 ### 첫 번째 자식 노드 찾기
 
 ```
-$('div').children().first();
-$('div`).children().eq(0);
-$('div').children(':first');
-$('div').children(':eq(0)');
+$('div').children().first(); // 메서드 2번
+$('div`).children().eq(0); // 메서드 2번
+$('div').children(':first'); // 메서드 1번
+$('div').children(':eq(0)'); // 메서드 1번
 ```
+
+세 번째 네 번째 방법처럼 메서드를 적게 호출하는 것이 효율적이다.<br>
+$()를 변수에 넣고(`var elem = $('div').children();`) 메서드를 적게 쓰는게 좋다.
 
 ### 마지막 자식 노드 찾기
 

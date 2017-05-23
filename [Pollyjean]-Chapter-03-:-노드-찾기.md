@@ -93,12 +93,12 @@ $('div').each(function(index){
 
 ### 첫 번째 자식 노드 찾기
 
-``
+```
 $('div').children().first();
 $('div`).children().eq(0);
 $('div').children(':first');
 $('div').children(':eq(0)');
-``
+```
 
 ### 마지막 자식 노드 찾기
 

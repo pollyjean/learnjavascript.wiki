@@ -105,4 +105,14 @@ $()를 변수에 넣고(`var elem = $('div').children();`) 메서드를 적게 �
 
 ### 마지막 자식 노드 찾기
 
+```
+var elem = $('div');
+$div.children().last(); // 주로 사용
+$div.children(':last'); // 주로 사용
+$div.children().eq($div.children().length-1);
+$div.children(':eq('+($대상.children().length-1)+')');
+$div.children().eq(-1);
+$div.children(':eq(-1)');
+```
+
 ### n번째 자식 노드 찾기

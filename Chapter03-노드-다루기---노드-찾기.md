@@ -27,10 +27,10 @@
 <h3>순차적으로 찾은 노드 접근하기</h3>
 <p>
 <code>
-$대상.each(function(index){
-var $target=$(this);
-또는
-var $target=$대상.eq(index);
+$대상.each(function(index){<br>
+	var $target=$(this);<br>
+	또는<br>
+	var $target=$대상.eq(index);<br>
 })
 </code>
 </p>

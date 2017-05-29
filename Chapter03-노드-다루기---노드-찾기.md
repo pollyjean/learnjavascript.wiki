@@ -41,27 +41,56 @@ $대상.each(function(index){
 <h3>찾은 노드의 자손(자식포함) 노드 중 특정 노드만 찾기</h3>
 <p>$대상.find("선택자")</p>
 <code>
-<strong>filter() 메서드와 find()메서드의 차이점</strong>
-
+<strong>filter() 메서드와 find()메서드의 차이점</strong><br>
+filter() 메서드는 현재 노드 중에서 특정 노드를 걸러내고 싶을 때 사용. 검색 대상에서 자식 및 자손노드 제외.
+find() 메서드는 현재 노드와 자손 노드 중에서 특정 노드를 찾고 싶을 때 사용. 검색 대상에서 현재 노드는 제외.
 </code>
 <h3>인덱스 값 구하기</h3>
+<p>$대상.index()<br>
+$목록.index($대상)<br>
+$목록.index(대상DOM)
+</p>
+<p>주의 - 106쪽 예제 소스 09_02참조</p>
 
 <h2>Lesson 03 자식 노드 다루기</h2>
 <h3>모든 자식노드</h3>
+<p>$대상.children() - 자손노드는 구하지않음.</p>
 <h3>특정 자식 노드만 찾기</h3>
+<p>$대상.children("선택자")</p>
 <h3>첫 번째 자식 노드 찾기</h3>
+<p>
+$대상.children().first()<br>
+$대상.children().eq(0)<br>
+$대상.children(":first")<br>
+$대상.children(":eq(0)")
+</p>
 <h3>마지막 자식 노드 찾기</h3>
+<p>
+$대상.children().last()<br>
+$대상.children().eq(-1)<br>
+$대상.children(":last")<br>
+$대상.children(":eq(-1)")<br>
+$대상.children().eq($대상.children().length-1)<br>
+$대상.children("eq("+$대상.children().length-1)+")");
+</p>
 <h3>n번째 자식 노드 찾기</h3>
+<p>$대상.children().eq(index)<br>
+$대상.children(":eq("+index+")")</p>
 
 <h2>Lesson 04 부모 노드 다루기</h2>
 <h3>부모노드 찾기</h3>
+<p>$대상.parent()</p>
 <h3>조상노드 찾기</h3>
+<p>$대상.parents(), $대상.parents("선택자");</p>
 
 <h2>Lesson 05 형제 노드 다루기</h2>
 <h3>이전 형제 노드 찾기</h3>
+<p>$대상.prev(), $대상.prevAll(), $대상.prevAll(["선택자"])</p>???여기서 []이건 왜 썼지?
 <h3>다음 형제 노드 찾기</h3>
+<p>$대상.next(), $대상.nextAll(), ...</p>
 
 <h2>Lesson 06 미션</h2>
 <h3>탭메뉴 아이템 갯수 출력하기</h3>
 <h3>클릭한 탭메뉴 인덱스 값 출력하기</h3>
 <h3>1초에 한 번씩 탭메뉴 아이템에 select 클래스 적용하기</h3>
+<p>알아서 한번 풀어보세요~~</p>

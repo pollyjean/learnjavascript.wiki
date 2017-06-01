@@ -122,3 +122,7 @@ var $div = $('div');
 $div.children().eq(index);
 $div.children(':eq('+index+')');
 ```
+
+## Lesson 04 : 부모 노드 찾기
+
+

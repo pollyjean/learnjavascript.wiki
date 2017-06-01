@@ -125,4 +125,20 @@ $div.children(':eq('+index+')');
 
 ## Lesson 04 : 부모 노드 찾기
 
+`parent()` : 부모<br>
+`parents('div')` : 조상(부모들)
 
+## Lesson 05 : 자매/형제 노드
+
+### 이전/다음 자매/형제 노드 찾기
+
+```
+var $div = $('div');
+$div.prev() // 바로 앞의 노드
+$div.prev().prev() // 앞, 앞의 노드
+$div.prevAll('.menu01') // 앞의 노드 중 menu01 클래스 노드
+
+$div.next() // 바로 다음 노드
+$div.next().next() // 다음, 다음 노드
+$div.nextAll() // 다음 노드 전부
+```

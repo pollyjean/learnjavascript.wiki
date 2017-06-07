@@ -73,4 +73,8 @@ $('ul').appendTo('.menu5');
 // .menu4를 .menu2의 앞으로 이동
 $('.menu4').insertBefore('.menu2');
 $('.menu2').before('.menu4');
+
+// .menu3를 .menu6의 뒤로 이동
+$('.menu3').insertAfter('.menu6');
+$('.menu6').after('.menu3');
 ```

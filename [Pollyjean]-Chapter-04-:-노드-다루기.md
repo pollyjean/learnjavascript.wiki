@@ -22,3 +22,11 @@ $('<li class="first">First</li>').prependTo('ul:first');
 var $list = $('<li>First Item</li>');
 $('ul').prepend($list); // 객체로 추가할 수도 있다.
 ```
+
+같은 형제 앞에 추가하는 `insertBefore()`, `before()` 로 추가할 수도 있다.
+
+```
+var $list = $('<li>First Item</li>');
+$list.insertBefore('ul:first');
+$('ul:first').before($list);
+```

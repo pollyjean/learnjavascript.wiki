@@ -11,7 +11,7 @@ var $pindiv = $('<div><p>Paragraph</p></div>') // 태그대로 노드를 구조 
 var $newtable = $('<table class="new">'); // 테이블 태그로 new 클래스를 가진 table 노드 생성
 ```
 
-### 자식의 맨 앞에 추가
+### 자식의 맨 앞에 추가, 앞에 추가
 
 `prepend()`, `prependTo()` 는 순서의 차이일 뿐이다.
 
@@ -23,10 +23,34 @@ var $list = $('<li>First Item</li>');
 $('ul').prepend($list); // 객체로 추가할 수도 있다.
 ```
 
-같은 형제 앞에 추가하는 `insertBefore()`, `before()` 로 추가할 수도 있다.
+같은 자매/형제 앞에 추가하는 `insertBefore()`, `before()` 로 추가할 수도 있다.
 
 ```
 var $list = $('<li>First Item</li>');
-$list.insertBefore('ul:first');
-$('ul:first').before($list);
+$list.insertBefore('ul:first li:first');
+
+var $list = $('<li>First Item</li>');
+$('ul:first li:first').before($list);
+```
+
+### 자식의 맨 뒤에 추가, 뒤에 추가
+
+`append()`, `appendTo()` 는 순서의 차이일 뿐이다.
+
+```
+$('ul').append('<li>Added Item</li>');
+$('<li class="last">Last</li>').appendTo('ul:first');
+
+var $list = $('<li>Last Item</li>');
+$('ul').append($list); // 객체로 추가할 수도 있다.
+```
+
+같은 자매/형제 뒤에 추가하는 `insertAfter()`, `after()` 로 추가할 수도 있다.
+
+```
+var $list = $('<li>First Item</li>');
+$list.insertAfter('ul:first li:last');
+
+var $list = $('<li>First Item</li>');
+$('ul:first li:last').after($list);
 ```

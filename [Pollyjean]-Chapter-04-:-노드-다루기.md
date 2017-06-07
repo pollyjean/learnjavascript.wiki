@@ -54,3 +54,9 @@ $list.insertAfter('ul:first li:last');
 var $list = $('<li>First Item</li>');
 $('ul:first li:last').after($list);
 ```
+
+---
+
+## Lesson 02 : 노드 이동
+
+`append()`, `appendTo()`, `prepend()`, `prependTo()`, `insertBefore()`, `before()`, `insertAfter()`, `after()` 에서 목적지가 기존 노드면 이동합니다.

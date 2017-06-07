@@ -19,6 +19,16 @@
 
 ---
 
-## Lesson 02 : 핵심
+## Lesson 02 : jQuery에서 스타일 다루기
 
 ### 스타일 값 구하기
+
+결과값은 문자열로 나온다.
+
+```
+$('div').css('font-size'); // 폰트 크기 스타일
+
+var divStyle = $('div').css(['width', 'height']); // 폭과 높이 구하기
+divStyle.width;
+divStyle.height;
+```

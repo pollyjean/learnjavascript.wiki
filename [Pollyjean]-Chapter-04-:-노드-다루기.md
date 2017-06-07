@@ -59,7 +59,7 @@ $('ul:first li:last').after($list);
 
 ## Lesson 02 : 노드 이동
 
-`append()`, `appendTo()`, `prepend()`, `prependTo()`, `insertBefore()`, `before()`, `insertAfter()`, `after()` 에서 목적지가 기존 노드면 이동합니다.
+`append()`, `appendTo()`, `prepend()`, `prependTo()`, `insertBefore()`, `before()`, `insertAfter()`, `after()` 에서 옮길 대상이 존재하고 목적지가 기존 노드면 이동합니다.
 
 ```
 // .menu5 를 ul의 자식의 맨 앞으로 이동
@@ -77,4 +77,34 @@ $('.menu2').before('.menu4');
 // .menu3를 .menu6의 뒤로 이동
 $('.menu3').insertAfter('.menu6');
 $('.menu6').after('.menu3');
+```
+
+---
+
+### Lesson 03 : 노드 삭제
+
+#### 특정 노드 삭제
+
+`$('ul li:even').remove()`
+
+#### 자식 노드 전부 삭제
+
+`$('ul').children().remove()`
+
+---
+
+### Lesson 04: 노드 읽고, 변경하기
+
+#### 노드 읽기
+
+```
+$('div').html(); // 내부를 HTML코드까지 전부 읽기/가져오기
+$('div').text(); // 내부의 Text만 읽기/가져오기
+```
+
+#### 노드 수정하기
+
+```
+$('div').html('<p>Edited</p>'); // 내부의 내용을 해당 HTML 태그 등으로 바꾼다. 내부 구조 무시.
+$('div').text('Edited'); // 내부의 내용을 해당 Text로 바꾼다. 내부 구조 무시.
 ```

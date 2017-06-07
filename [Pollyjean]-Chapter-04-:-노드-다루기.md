@@ -7,7 +7,18 @@
 무적의 $(), 생긴대로 만들어 준다. jQuery객체 구조로 만든다.
 
 ```
-var $pindiv = $('<div><p></p></div>') // 태그대로 노드를 구조 생성
+var $pindiv = $('<div><p>Paragraph</p></div>') // 태그대로 노드를 구조 생성
 var $newtable = $('<table class="new">'); // 테이블 태그로 new 클래스를 가진 table 노드 생성
 ```
 
+### 자식의 맨 앞에 추가
+
+`prepend()`, `prependTo()` 는 순서의 차이일 뿐이다.
+
+```
+$('ul').prepend('<li>Added Item</li>');
+$('<li class="first">First</li>').prependTo('ul:first');
+
+var $list = $('<li>First Item</li>');
+$('ul').prepend($list); // 객체로 추가할 수도 있다.
+```

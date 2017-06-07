@@ -28,7 +28,7 @@
 ```
 $('div').css('font-size'); // 폰트 크기 스타일
 
-var divStyle = $('div').css(['width', 'height']); // 폭과 높이 구하기
+var divStyle = $('div').css(['width', 'height']); // 폭과 높이 구하기, 배열로 가져올 수 있다. jQuery 1.9 부터
 divStyle.width;
 divStyle.height;
 ```

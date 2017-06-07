@@ -60,3 +60,13 @@ $('ul:first li:last').after($list);
 ## Lesson 02 : 노드 이동
 
 `append()`, `appendTo()`, `prepend()`, `prependTo()`, `insertBefore()`, `before()`, `insertAfter()`, `after()` 에서 목적지가 기존 노드면 이동합니다.
+
+```
+// .menu5 를 ul의 맨 앞으로 이동
+$('.menu5').prepend('ul');
+$('ul').prependTo('.menu5');
+
+// .menu4 를 ul의 맨 뒤로 이동
+$('.menu4').append('ul');
+$('ul').appendTo('.menu5');
+```

@@ -111,3 +111,12 @@ $('div').text('Edited'); // 내부의 내용을 해당 Text로 바꾼다. 내부
 // html()로 자식노드 다 지워버리기, 루프를 돌지 않고 그냥 다 지워버림
 $('div').html('');
 ```
+
+---
+
+#### 예제
+
+jQuery API 문서 참조하는게 낫다.
+
+* [DOM 내부 추가](https://api.jquery.com/category/manipulation/dom-insertion-inside/)
+* [DOM 외부 추가](https://api.jquery.com/category/manipulation/dom-insertion-outside/)

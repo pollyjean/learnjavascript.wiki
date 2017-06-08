@@ -32,3 +32,5 @@ var divStyle = $('div').css(['width', 'height']); // 폭과 높이 구하기, �
 divStyle.width;
 divStyle.height;
 ```
+
+### 스타일 값 설정하기

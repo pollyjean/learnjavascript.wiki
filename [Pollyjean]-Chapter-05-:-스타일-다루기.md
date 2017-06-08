@@ -49,10 +49,13 @@ $('ul li').css({
 
 ```
 $('div').addClass('added');
+$('ul li').addClass('list border last'); // 여러개 class 추가도 가능
 ```
 
 ### 클래스 삭제
 
 ```
 $('div').removeClass('added');
+$('ul li').removeClass('border last'); // 여러개 class 삭제도 가능
+$('ul li').removeClass(); // class 다 삭제하기
 ```

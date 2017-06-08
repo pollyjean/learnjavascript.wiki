@@ -27,5 +27,5 @@ $('div').data('product'); // div 태그에서 data-product 속성 값을 가져�
 
 ```
 $('img').attr('src', 'img02.jpg');
-$('ul li').data('sw', 'on');
+$('ul li').data('sw', 'on'); // <li data-sw='on'>
 ```

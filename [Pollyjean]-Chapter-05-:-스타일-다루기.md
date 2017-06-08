@@ -40,5 +40,19 @@ $('div').css('fontSize', 20);
 $('ul li').css({
   'font-size' : '1.5em',
   'font-weight' : 'bold'
-});
+}); // 한번에 여러 가지 스타일 수정 가능
+```
+
+### 클래스 추가
+
+여러개의 스타일을 일일히 바꿔주는 거 보다 (스타일 등을 미리 지정한)클래스를 추가`addClass`하거나 빼주는`removeClass` 게 편할 수도 있다.
+
+```
+$('div').addClass('added');
+```
+
+### 클래스 삭제
+
+```
+$('div').removeClass('added');
 ```

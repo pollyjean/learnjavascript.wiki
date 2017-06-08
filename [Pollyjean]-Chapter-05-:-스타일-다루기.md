@@ -34,3 +34,11 @@ divStyle.height;
 ```
 
 ### 스타일 값 설정하기
+
+```
+$('div').css('fontSize', 20);
+$('ul li').css({
+  'font-size' : '1.5em',
+  'font-weight' : 'bold'
+});
+```

@@ -19,3 +19,27 @@
 1. 캡처
 2. 타깃
 3. 버블링
+
+jQuery는 타깃과 버블 단계를 지원함.
+
+#### 1. 캡처 단계
+브라우저가 Document부터 하위 노드 까지 이벤트가 있나 찾아 봄
+
+```
+document.addEventListner("click", function(){...}, true);
+```
+
+#### 2. 타깃 단계
+이벤트가 발생한 노드에 머무는 단계
+
+```
+$('li').on('click', function(){...});
+document.addEventListner("click", function(){...}, false);
+```
+
+#### 3. 버블링 단계
+캡처와 반대로 이벤트가 발생한 노드부터 Document 까지 이벤트가 있나 거슬러 올라감
+
+```
+$('li').on('click', function(){...});
+```

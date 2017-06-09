@@ -35,7 +35,7 @@ $대상.each(function(index){
 </code>
 </pre>
 <p>중요!- each()에서 this는  DOM객체<br>
-$(this)는 DOM객체를 포장하고있는 새로운 jQuery객체 생성
+$(this)는 DOM객체를 포장하고있는 새로운 jQuery객체<br>
 $(this)의미 잘 알기, p98표 집어보고 넘어가기! </p>
 <h3>찾은 노드 중에서 특정 노드만 찾기</h3>
 <p>$대상.filter("선택자")<br>

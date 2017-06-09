@@ -43,3 +43,5 @@ document.addEventListner("click", function(){...}, false);
 ```
 $('li').on('click', function(){...});
 ```
+
+...

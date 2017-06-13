@@ -26,7 +26,7 @@ jQuery는 타깃과 버블 단계를 지원함.
 브라우저가 Document부터 하위 노드 까지 이벤트가 있나 찾아 봄
 
 ```
-document.addEventListner("click", function(){...}, true);
+$div.addEventListner("click", function(){...}, true);
 ```
 
 #### 2. 타깃 단계
@@ -34,7 +34,7 @@ document.addEventListner("click", function(){...}, true);
 
 ```
 $('li').on('click', function(){...});
-document.addEventListner("click", function(){...}, false);
+$div.addEventListner("click", function(){...}, false);
 ```
 
 #### 3. 버블링 단계

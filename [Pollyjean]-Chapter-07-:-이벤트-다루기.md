@@ -59,13 +59,13 @@ $('li').on('click', function(){...});
 #### Event 객체
 
 ```
-$('.entry-title').on('click', function(e){console.log(e.type; )}); // 이벤트 이름 : 'click'
-$('.entry-title').on('click', function(e){console.log(e.target; )}); // 실제 이벤트를 발생시킨 대상 : '.entry-title'
-$('.entry-title').on('click', function(e){console.log(e.currentTarget; )}); // 이벤트가 등록되어있는 대상 
-$('.entry-title').on('click', function(e){console.log(e.cancelable; )}); // 이벤트 기본 동작 취소 가능 여부 : true
-$('.entry-title').on('click', function(e){console.log(e.preventDefault(); )}); // 이벤트 기본 동작 취소(ex: a태그의 href 링크)
-$('.entry-title').on('click', function(e){console.log(e.bubbles; )}); // 버블링(이벤트 탐색 거슬러 올라가기) 여부
-$('.entry-title').on('click', function(e){console.log(e.stopPropagation(); )}); // 이벤트 탐색 중지
+$('.entry-title').on('click', function(e){console.log(e.type)}); // 이벤트 이름 : 'click'
+$('.entry-title').on('click', function(e){console.log(e.target)}); // 실제 이벤트를 발생시킨 대상 : '.entry-title'
+$('.entry-title').on('click', function(e){console.log(e.currentTarget)}); // 이벤트가 등록되어있는 대상 
+$('.entry-title').on('click', function(e){console.log(e.cancelable)}); // 이벤트 기본 동작 취소 가능 여부 : true
+$('.entry-title').on('click', function(e){console.log(e.preventDefault() )}); // 이벤트 기본 동작 취소(ex: a태그의 href 링크)
+$('.entry-title').on('click', function(e){console.log(e.bubbles; )}); // 버블링(이벤트 탐색 거슬러 올라가기) 여부 : true
+$('.entry-title').on('click', function(e){console.log(e.stopPropagation())}); // 이벤트 탐색 중지
 ```
 
 target과 currentTarget은 같을 수도 있고 다를 수도 있다. (ex: 부모에 이벤트가 걸려있는데 자식을 클릭하는 경우)

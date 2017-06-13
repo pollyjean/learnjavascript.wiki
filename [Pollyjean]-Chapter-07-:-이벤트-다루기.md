@@ -118,6 +118,8 @@ $('li').one('click', function(){...});
 2. 이벤트리스너를 실행하고
 3. 기본행동을 한다
 
+그런데
+
 ```
 $('a').on('click', function(e){e.preventDefault()}; // 이러면 a 링크를 클릭해도 아무런 반응이 없다.
 ```

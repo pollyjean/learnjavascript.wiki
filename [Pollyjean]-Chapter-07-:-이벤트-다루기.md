@@ -56,4 +56,13 @@ $div.addEventListner("click", function(){...}, false);
 $('li').on('click', function(){...});
 ```
 
-...
+#### Event 객체
+
+```
+$('.entry-title').on('click', function(e){console.log(e.type; )}); // 이벤트 이름 : 'click'
+$('.entry-title').on('click', function(e){console.log(e.target; )}); // 실제 이벤트를 발생시킨 대상 : '.entry-title'
+$('.entry-title').on('click', function(e){console.log(e.currentTarget; )}); // 
+$('.entry-title').on('click', function(e){console.log(e.cancelable; )}); // 이벤트 기본 동작 취소 가능 여부 : true
+$('.entry-title').on('click', function(e){console.log(e.preventDefault(); )});
+$('.entry-title').on('click', function(e){console.log(e.bubbles; )});
+$('.entry-title').on('click', function(e){console.log(e.stopPropagation(); )});

@@ -34,7 +34,7 @@ $div.addEventListner("click", function(){...}, true); // 캡처 단계에서 이
 ```
 $div.addEventListner("click", function(e){
   alert('이벤트는 여기서 멈춘다. 이것만 실행되고 자식 이벤트는 실행하지 않는다.');
-  e.stopPropagation() // 이벤트의 흐름을 끊는 함수
+  e.stopPropagation() // 이벤트의 흐름을 끊는 메서드
 }, true);
 ```
 

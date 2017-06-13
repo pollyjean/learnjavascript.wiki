@@ -73,6 +73,31 @@ target과 currentTarget은 같을 수도 있고 다를 수도 있다. (예: 부�
 
 ---
 
-## Lesson 02 : 이벤트
+## Lesson 02 : jQuery 이벤트
 
-### 
+### 일반 이벤트 등록
+
+jQuery 에서 여러게의 엘리먼트에 이벤트를 걸면 각각의 이벤트 리스너가 생성된다.
+
+```
+$('li').on('click', function(){...}); // .on()은  jQuery 1.7 이후 부터 가능, 요렇게 등록하면 모든 li에 각각 이벤트가 걸린다.
+```
+
+### 단축 이벤트 등록
+
+많이 쓰는 이벤트를 간단하게
+
+```
+$('li').click(function(){...}); // $('li').on('click', function(){...}); 와 같다.
+$('li').mouseenter(function(){...}); // $('li').on('mouseenter', function(){...}); 와 같다.
+```
+
+### 등록한 이벤트 제거
+
+```
+$('li').on('click', eventListner);
+
+$('li').off('click', eventListner); // li에서 click 이벤트에 등록된 eventListner 라는 이벤트리스너만 제거
+$('li').off('click'); // li에서 click 이벤트 제거
+$('li').off(); // li에서 이벤트 제거
+```

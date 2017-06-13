@@ -67,3 +67,5 @@ $('.entry-title').on('click', function(e){console.log(e.preventDefault(); )}); /
 $('.entry-title').on('click', function(e){console.log(e.bubbles; )}); // 버블링(이벤트 탐색 거슬러 올라가기) 여부
 $('.entry-title').on('click', function(e){console.log(e.stopPropagation(); )}); // 이벤트 탐색 중지
 ```
+
+target과 currentTarget은 같을 수도 있고 다를 수도 있다. (ex: 부모에 이벤트가 걸려있는데 자식을 클릭하는 경우)

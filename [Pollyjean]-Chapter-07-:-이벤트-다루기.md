@@ -26,7 +26,16 @@ jQuery는 타깃과 버블 단계를 지원함.
 브라우저가 Document부터 하위 노드(DOM 객체를 따라 흐름) 까지 이벤트가 있나 찾아 봄
 
 ```
-$div.addEventListner("click", function(){...}, true);
+$div.addEventListner("click", function(){...}, true); // 캡처 단계에서 이벤트 등록
+```
+
+이런 용도로 쓸 수 있다. 그러나 거의 쓰지 않는다.
+
+```
+$div.addEventListner("click", function(e){
+  alert('이벤트는 여기서 멈춘다. 이것만 실행되고 자식 이벤트는 실행하지 않는다.');
+  e.stopPropagation() // 이벤트의 흐름을 끊는 함수
+}, true);
 ```
 
 #### 2. 타깃 단계

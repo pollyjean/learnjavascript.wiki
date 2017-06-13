@@ -129,3 +129,9 @@ $('a').on('click', function(e){e.preventDefault()}; // 이러면 a 링크를 클
 1. 클릭하면
 2. 이벤트리스너를 실행하고
 3. 끝낸다
+
+(정석은 아니지만) 대신에 이렇게 해도 된다.
+
+```
+$('a').on('click', function(e){return false}; 
+```

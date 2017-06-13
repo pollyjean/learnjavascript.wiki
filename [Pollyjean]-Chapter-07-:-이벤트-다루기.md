@@ -137,3 +137,18 @@ $('a').on('click', function(e){e.preventDefault()}; // 이러면 a 링크를 클
 $('a').on('click', function(e){return false}; 
 <a href='#' onclick='return false;'>link</a> /* 인라인으로 이렇게 많이 쓴다 */
 ```
+
+### 이벤트 탐색 멈추기
+
+이벤트가 여러가지 겹쳐있을때 그 이벤트만 하고 멈출때 많이 쓴다.<br>
+jQuery는 캡처단계를 안하니까 타깃, 버블링(위로 올라가는) 해당 이벤트할 때 멈추고 그 상위 노드의 이벤트를 안하는 효과
+
+```
+$('li').on('click', function(e){e.stopPropagation()};
+```
+
+### 버블링 활용 : 하나의 이벤트리스너로 여러 이벤트 처리
+
+```
+```
+

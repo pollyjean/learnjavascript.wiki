@@ -59,6 +59,7 @@ $('li').on('click', function(){...});
 #### Event 객체
 
 ```
+$('.entry-title').on('click', function(e){console.log(e.eventPhase)}); // 현재 이벤트 단계 : 캡처는 1, 타깃은 2, 버블링은 3
 $('.entry-title').on('click', function(e){console.log(e.type)}); // 이벤트 이름 : 'click'
 $('.entry-title').on('click', function(e){console.log(e.target)}); // 실제 이벤트를 발생시킨 대상 : '.entry-title'
 $('.entry-title').on('click', function(e){console.log(e.currentTarget)}); // 이벤트가 등록되어있는 대상 
@@ -68,5 +69,4 @@ $('.entry-title').on('click', function(e){console.log(e.bubbles; )}); // 버블�
 $('.entry-title').on('click', function(e){console.log(e.stopPropagation())}); // 이벤트 탐색 중지
 ```
 
-target과 currentTarget은 같을 수도 있고 다를 수도 있다. (예: 부모에 이벤트가 걸려있는데 자식을 클릭하는 경우)<br>
-기본동작 취소 여부나 버블링 여부는 이벤트에 특성에 달려있다. (예: 창 크기가 변하거나(resize), 포커스를 잃거나(blur), 포커스 됐을 때(focus))
+target과 currentTarget은 같을 수도 있고 다를 수도 있다. (예: 부모에 이벤트가 걸려있는데 자식을 클릭하는 경우)

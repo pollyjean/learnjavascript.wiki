@@ -56,7 +56,7 @@ $div.addEventListner("click", function(){...}, false);
 $('li').on('click', function(){...});
 ```
 
-#### Event 객체
+### Event 객체
 
 ```
 $('.entry-title').on('click', function(e){console.log(e.eventPhase)}); // 현재 이벤트 단계 : 캡처는 1, 타깃은 2, 버블링은 3
@@ -70,3 +70,9 @@ $('.entry-title').on('click', function(e){console.log(e.stopPropagation())}); //
 ```
 
 target과 currentTarget은 같을 수도 있고 다를 수도 있다. (예: 부모에 이벤트가 걸려있는데 자식을 클릭하는 경우)
+
+---
+
+## Lesson 02 : 이벤트
+
+### 

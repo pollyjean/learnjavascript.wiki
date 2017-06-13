@@ -23,7 +23,7 @@
 jQuery는 타깃과 버블 단계를 지원함.
 
 #### 1. 캡처 단계
-브라우저가 Document부터 하위 노드 까지 이벤트가 있나 찾아 봄
+브라우저가 Document부터 하위 노드(DOM 객체를 따라 흐름) 까지 이벤트가 있나 찾아 봄
 
 ```
 $div.addEventListner("click", function(){...}, true);

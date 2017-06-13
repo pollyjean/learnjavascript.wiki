@@ -36,7 +36,7 @@ $div.addEventListner("click", function(){...}, true); // 캡처 단계에서 이
 ```
 $div.addEventListner("click", function(e){
   alert('이벤트는 여기서 멈춘다. 이것만 실행되고 자식 이벤트는 실행하지 않는다.');
-  e.stopPropagation() // 이벤트의 흐름을 끊는 메서드
+  e.stopPropagation() // 이벤트의 탐색을 멈추는(stop) 메서드
 }, true);
 ```
 
@@ -49,7 +49,8 @@ $div.addEventListner("click", function(){...}, false);
 ```
 
 #### 3. 버블링 단계
-캡처와 반대로 이벤트가 발생한 노드부터 Document 까지 이벤트가 있나 거슬러 올라감
+캡처와 반대로 이벤트가 발생한 노드부터 Document 까지 이벤트가 있나 거슬러 올라감<br>
+버블링은 이벤트 종류에 따라 있을 수도 있고 없을 수도 있다. 그런 이벤트가 있으면 버블링 도중에 이벤트 탐색을 멈춘다.
 
 ```
 $('li').on('click', function(){...});

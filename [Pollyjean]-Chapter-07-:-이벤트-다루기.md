@@ -101,3 +101,12 @@ $('li').off('click', eventListner); // li에서 click 이벤트에 등록된 eve
 $('li').off('click'); // li에서 click 이벤트 제거
 $('li').off(); // li에서 이벤트 제거
 ```
+
+### 이벤트 딱 한 번만 실행
+
+한 번 실행하고 이벤트 제거
+
+```
+$('li').one('click', function(){...});
+```
+

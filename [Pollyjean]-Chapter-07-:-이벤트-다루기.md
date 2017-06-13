@@ -180,3 +180,38 @@ $('ul').append('<li>last menu</li>'); // 이 li에는 이벤트가 없다.
 $('ul').on('click', 'li', function(){...}); // li를 클릭했을 때 이벤트 실행이 되지만 실제 이벤트는 ul에만 걸려 있음
 $('ul').append('<li>last menu</li>'); // 그래서 여기에도 자동으로 이벤트가 등록됨
 ```
+
+### 이벤트 발생시키기
+
+실제 동작을 안하고 동작한 것 처럼 이벤트를 실행<br>
+내부를 잘 모르는 jQuery 라이브러리를 쓸 때 click 이벤트 등을 발생시킬때 활용할 수 있다.
+
+```
+$('li:first').trigger('click'); // 첫번째 li를 클릭한 것처럼
+```
+
+### 사용자 정의 이벤트
+
+라이브러리 만들때 많이 쓴다. (예: 슬라이드의 next, prev 이벤트)
+
+
+```
+var event = jQuery.Event("CustomEvent");
+event.prev = function(){...};
+event.next = function(){...};
+
+$('li').on('CustomEvent', function(e) {
+  e.prev;
+});
+
+$('div').on('click', function(e) {
+  $('li').trigger('CustomEvent); // div를 click하면 li에 등록된 CustomEvent를 실행
+});
+```
+
+### mouseover vs. mouseenter
+
+mouseover/mouseout 은 내부에 노드가 있으면 그 노드에 갈때마다 이벤트가 발생하고<br>
+mouseenter/mouseleave는 내부에 노드가 있어도 해당 노드에 들어올때만 이벤트를 발생한다.
+
+그래서 보통은 mouseenter/mouseleave를 사용한다. [API 문서 참조](http://api.jquery.com/mouseenter/)

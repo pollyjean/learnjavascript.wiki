@@ -6,4 +6,5 @@
 ### Chapter 04 : [노드 다루기](https://github.com/pollyjean/learnjavascript/wiki/%5BPollyjean%5D-Chapter-04-:-%EB%85%B8%EB%93%9C-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
 ### Chapter 05 : [스타일 다루기](https://github.com/pollyjean/learnjavascript/wiki/%5BPollyjean%5D-Chapter-05-:-%EC%8A%A4%ED%83%80%EC%9D%BC-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
 ### Chapter 06 : [속성 다루기](https://github.com/pollyjean/learnjavascript/wiki/%5BPollyjean%5D-Chapter-06-:-%EC%86%8D%EC%84%B1-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
-### Chapter 07 : [이벤트 다루기]
+### Chapter 07 : [이벤트 다루기](https://github.com/pollyjean/learnjavascript/wiki/%5BPollyjean%5D-Chapter-07-:-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
+### Chapter 08 : [위치/크기 관련 기능 다루기]

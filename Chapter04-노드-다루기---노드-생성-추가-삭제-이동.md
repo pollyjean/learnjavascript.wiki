@@ -9,14 +9,16 @@
 
 ### 핵심02 신규 노드를 첫 번째 자식 노드로 추가
 <pre>
-$부모노드.prepend($추가노드)<br>$추가노드.prependTo($부모노드)<br>$추가노드.insertBefore($부모노드)<br>$추가노드.before($부모노드)
+$부모노드.prepend($추가노드)<br>$추가노드.prependTo($부모노드)
 </pre>
 <p>- 부모노드와 추가노드 위치가 다를 뿐 기능은 동일함</p>
 <p>1. 가장 간단한 방법은 추가하고자 하는 태그 정보를 문자열로 만들어 prepend() 메서드를 호출하면 됨 - p.142 풀이01</p>
 <p>2. 추가할 노드를 jquery 객체로 만들어 추가하는 방법(주로 스타일 속성이나 기타 내용을 설정한 후 추가하고자 할때 많이 사용함) - p.142 풀이02</p>
 <p>3. prependTo() 메서드는 prepend() 메서드를 사용할 때 $추가노드 위치와 $부모노드 위치가 바뀌었을 뿐 동일한 기능을 함</p>
-<p>before() – 지정한 요소의 시작 부분에 내용을 삽입<br>
-insertBefore() – 지정한 요소의 시작 부분에 내용을 삽입<br>
-# before()와 insertBefore()는 동일한 기능을 수행하지만, 삽입될 내용와 타겟의 위치가 다름.<br>
-A.before(B) – A 앞에 B를 추가<br>
-A.insertBefore(B) – B 앞에 A를 추가<p>
+<pre>
+$추가노드.insertBefore($부모노드)<br>$추가노드.before($부모노드)
+</pre>
+<p>- before() – 지정한 요소의 시작 부분에 내용을 삽입<br>
+- insertBefore() – 지정한 요소의 시작 부분에 내용을 삽입<br>
+- before()와 insertBefore()는 동일한 기능을 수행하지만, 삽입될 내용와 타겟의 위치가 다름.<br>
+- before(B) – A 앞에 B를 추가<br>- insertBefore(B) – B 앞에 A를 추가<p>

@@ -8,30 +8,29 @@
 <pre>
 <code>
 $(document).ready(function() {
-                var count = 0;
-                $("#btnAdd").click(function() {
-                     count++;
-                    // 신규 노드 생성
-                     var $<code>li</code> = $("<<code>li</code>>new menu" + count + <<code>/li</code>>");
+  var count = 0;
+  $("#btnAdd").click(function() {
+  count++;
+  // 신규 노드 생성
+  var $<code>li</code> = $("<<code>li</code>>new menu" + count + <<code>/li</code>>");
 
-                    // 테스트를 위한 신규 노드 출력
-                    console.log($<code>li</code>.get(0));
-                })
-            });
+  // 테스트를 위한 신규 노드 출력
+  console.log($<code>li</code>.get(0));
+    })
+ });
 $(document).ready(function() {
-                var count = 0;
-                $("#btnAdd").click(function() {
-                    count++;
-                    //신규 노드를 생성
-                    var newLI = document.createElement("<code>li</code>");
-                    // 신규 노드의 텍스트 노드 생성
-                    var <code>li</code>Text = document.createTextNode("new menu" + count);
-                    // 텍스트 노드를 신규 노드에 추가
-                    newLI.appendChild(<code>li</code>Text);
+   var count = 0;
+   $("#btnAdd").click(function() {
+    count++;
+    //신규 노드를 생성
+    var newLI = document.createElement("<code>li</code>");
+    // 신규 노드의 텍스트 노드 생성
+    var <code>li</code>Text = document.createTextNode("new menu" + count);
+    // 텍스트 노드를 신규 노드에 추가
+    newLI.appendChild(<code>li</code>Text);
 
-                    // 테스트를 위한 신규 노드 출력
-                    console.log(newLI);
-
+    // 테스트를 위한 신규 노드 출력
+    console.log(newLI);
                 })
             });
 </code>

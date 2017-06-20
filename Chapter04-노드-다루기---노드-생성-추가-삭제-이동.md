@@ -18,7 +18,5 @@ $부모노드.prepend($추가노드)<br>$추가노드.prependTo($부모노드)
 <pre>
 $추가노드.insertBefore($부모노드)<br>$추가노드.before($부모노드)
 </pre>
-<p>- before() – 지정한 요소의 시작 부분에 내용을 삽입<br>
-- insertBefore() – 지정한 요소의 시작 부분에 내용을 삽입<br>
-- before()와 insertBefore()는 동일한 기능을 수행하지만, 삽입될 내용와 타겟의 위치가 다름.<br>
+<p>- before()와 insertBefore()는 동일한 기능을 수행하지만, 삽입될 내용와 타겟의 위치가 다름.<br>
 - before(B) – A 앞에 B를 추가<br>- insertBefore(B) – B 앞에 A를 추가<p>

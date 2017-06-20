@@ -21,3 +21,12 @@ $('div').position().left // 리턴값 : 30 이라는 숫자
 ```
 $('div').offsetParent();
 ```
+
+### 지역 좌표 구하기
+
+부모 노드 좌표 `offsetParent()`를 기준으로 `left:0`, `top:0` 위치를 시작점으로 하는 위치값
+
+```
+$('div').position().left;
+$('div').position().top;
+```

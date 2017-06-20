@@ -30,3 +30,12 @@ $('div').offsetParent();
 $('div').position().left;
 $('div').position().top;
 ```
+
+### 지역 위치 설정하기
+
+`css()`를 사용한다. 위치 값은 문자열, 숫자(단위는 px) 모두 가능하다.
+
+```
+$('div').css('top', 20);
+$('div').css({top: 20, left: '10px'});
+```

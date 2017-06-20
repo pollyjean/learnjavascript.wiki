@@ -10,5 +10,5 @@
 
 ### 핵심02 신규 노드를 첫 번째 자식 노드로 추가
 <pre>
-<code>$부모노드.prepend($추가노드)<br>$추가노드.prependTo($부모노드)</code>
+$부모노드.prepend($추가노드)<br>$추가노드.prependTo($부모노드)
 </pre>

@@ -11,7 +11,7 @@
 <pre>
 $부모노드.prepend($추가노드) : A안에 B를 추가<br>
 $추가노드.prependTo($부모노드) : B를 A안에 추가<br>
-$부모노드.before($추가노드)<br> : A앞에 B를 추가<br>
+$부모노드.before($추가노드) : A앞에 B를 추가<br>
 $추가노드.insertBefore($부모노드) : B를 A앞에 추가
 </pre>
 <p>- 부모노드와 추가노드 위치가 다를 뿐 기능은 동일함</p>

@@ -16,7 +16,7 @@ $부모노드.prepend($추가노드)<br>$추가노드.prependTo($부모노드)
 <p>2. 추가할 노드를 jquery 객체로 만들어 추가하는 방법(주로 스타일 속성이나 기타 내용을 설정한 후 추가하고자 할때 많이 사용함) - p.142 풀이02</p>
 <p>3. prependTo() 메서드는 prepend() 메서드를 사용할 때 $추가노드 위치와 $부모노드 위치가 바뀌었을 뿐 동일한 기능을 함 - p.143 풀이03</p>
 <pre>
-$추가노드.insertBefore($부모노드)<br>$추가노드.before($부모노드)
+$부모노드.before($추가노드)<br>$추가노드.insertBefore($부모노드)
 </pre>
 <p>- before()와 insertBefore()는 동일한 기능을 수행하지만, 삽입될 내용와 타겟의 위치가 다름.<br>
-- before(B) – A 앞에 B를 추가<br>- insertBefore(B) – B 앞에 A를 추가<p>
+- before()는 A 앞에 B를 추가<br>-  insertBefore()는 B를 A 앞에 추가<p>

@@ -22,7 +22,6 @@ jQuery: $content.css({fontSize:"12px", border:"4px solid #f00"});</code></pre></
 jQuery: $content.css("fontSize", "12px"), $content.css("fontSize", 14);</code></pre></li>
 </ul>
 
-
 <h2>Lesson 02 핵심 내용</h2>
 <h3>핵심 01 스타일 값 구하기</h3>
 <p>$대상.css("스타일 속성이름");<br>
@@ -35,6 +34,24 @@ console.log("width=" + info.width, "height=" + info.height);</code>
 </pre>
 <p>결과: width=300px, height=145px</p>
 <h3>핵심 02 스타일 값 설정하기</h3>
+<pre>
+<code>
+// 선택 메뉴 아이템 구하기
+var $item = $("ul.menu li.select");
+
+// #test에 클릭 이벤트 추가
+$("#test").click(function(){
+  // 현재 선택한 폰트 크기 구하기
+  var fontSize = parseInt($item.css("font-size"));
+
+  // 폰트 크기를 1증가
+  $item.css("font-size" , fontSize+1);
+})</code>
+</pre>
+<p>
+$대상.css("속성이름", "값")
+$대상.css({속성이름:값,속성이름:값})
+</p>
 <h3>핵심 03 클래스 추가</h3>
 <h3>핵심 04 클래스 삭제</h3>
 

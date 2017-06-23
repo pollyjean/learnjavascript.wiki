@@ -2,9 +2,9 @@
 <h2>Lesson 01 스타일 소개</h2>
 <h3>스타일 종류</h3>
 <ul><li>외부 스타일 : 헤더에 <code>&lt;link /&gt;</code></li>
-<li>외부 스타일 : 헤더에 (<code><link /></code>)</li>
-<li>내부 스타일 : 헤더에 <code><style></style></code></li>
-<li>인라인 스타일 : 본문에 직접 <code><div style="border:1px solid red"></div></code></li>
+<li>외부 스타일 : 헤더에 (<pre><code><link /></code></pre>)</li>
+<li>내부 스타일 : 헤더에 <code><style>~~</style></code></li>
+<li>인라인 스타일 : 본문에 직접 <pre><code><div style="border:1px solid red"></div></code></pre></li>
 </ul>
 
 <h3>스타일 다루는 방법</h3>
@@ -20,7 +20,7 @@ jQuery: $content.css("fontSize", "12px"), $content.css("font-size", "12px");</co
 <li>특징 03. 여러 스타일 속성값을 쉽게 변경 가능<br><pre><code>js: content.style.fontSize="12px";content.style.border="4px solid #f00; 
 jQuery: $content.css({fontSize:"12px", border:"4px solid #f00"});</code></pre></li>
 <li>특징 04. 단위 생략 가능<br><pre><code>js: content.style.fontSize="12px" 
- jQuery: $content.css("fontSize", "12px"), $content.css("fontSize", 14);</code></pre></li>
+jQuery: $content.css("fontSize", "12px"), $content.css("fontSize", 14);</code></pre></li>
 </ul>
 
 
@@ -32,8 +32,7 @@ $대상.css(["스타일 속성이름", "스타일 속성이름" ...]);</p>
 <p>결과: font-size=12px</p>
 <pre>
 <code>var info = $("ul.menu li").css(["width","height"]);
-console.log("width=" + info.width, "height=" + info.height);
-</code>
+console.log("width=" + info.width, "height=" + info.height);</code>
 </pre>
 <p>결과: width=300px, height=145px</p>
 <h3>핵심 02 스타일 값 설정하기</h3>

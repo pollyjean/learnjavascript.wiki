@@ -20,9 +20,6 @@
 <li>특징 04. 단위 생략 가능<br><code>js: content.style.fontSize="12px" / jQuery: $content.css("fontSize", "12px"), $content.css("fontSize", 14);</code></li>
 </ul>
 
-<p>인라인 스타일 접근 방법 : <code>content.style.color</code></p>
-<p>인라인 스타일 아닌 속성을 접근 : null 리턴</p>
-<p>내부, 외부 스타일 접근 방법 <code>window.getComputeStyle(content).border</code></p>
 
 <h2>Lesson 02 핵심 내용</h2>
 <h3>핵심 01 스타일 값 구하기</h3>

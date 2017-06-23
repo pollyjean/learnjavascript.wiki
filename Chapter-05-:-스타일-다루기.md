@@ -3,7 +3,7 @@
 <h3>스타일 종류</h3>
 <ul><li>외부 스타일 : 헤더에 <code>&lt;link /&gt;</code></li>
 <li>내부 스타일 : 헤더에 <code>&lt;style&gt; ~&lt;/style&gt;</code></li>
-<li>인라인 스타일 : 본문에 직접 <pre><code>&lt;div style="border:1px solid red"&gt;&lt;/div&gt;</code></pre></li>
+<li>인라인 스타일 : 본문에 직접 <code>&lt;div style="border:1px solid red"&gt;&lt;/div&gt;</code></li>
 </ul>
 
 <h3>스타일 다루는 방법</h3>

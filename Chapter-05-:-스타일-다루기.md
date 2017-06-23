@@ -1,8 +1,10 @@
+
 <h1>Lesson 01 스타일 소개</h1>
 <h2>스타일 종류</h2>
-<p>외부 스타일 : 헤더에 <code>&lt;link /&gt;</code></p>
-<p>내부 스타일 : 헤더에 <code><style type="text/css"></style></code></p>
-<p>인라인 스타일 : 본문에 직접 <code><div style="border:1px solid red"></div></code></p>
+<ul><li>외부 스타일 : 헤더에 <code>&lt;link /&gt;</code></li>
+<li>내부 스타일 : 헤더에 <code><style></style></code></li>
+<li>인라인 스타일 : 본문에 직접 <code><div style="border:1px solid red"></div></code></li>
+</ul>
 
 <h2>스타일 다루는 방법</h2>
 <p>정적인 방법 : 작성한 스타일에 직접 변경 -> 문서 재실행</p>
@@ -10,6 +12,7 @@
 
 <h2>jQuery를 활용한 스타일 다루는 방법의 특징</h2>
 <h3>특징 01 스타일 위치와 관계없이 스타일 속성 접근 가능</h3>
+<
 <p>인라인 스타일 접근 방법 : <code>content.style.color</code></p>
 <p>인라인 스타일 아닌 속성을 접근 : null 리턴</p>
 <p>내부, 외부 스타일 접근 방법 <code>window.getComputeStyle(content).border</code></p>

@@ -35,13 +35,17 @@ console.log("width=" + info.width, "height=" + info.height);</code>
 <p>결과: width=300px, height=145px</p>
 <h3>핵심 02 스타일 값 설정하기</h3>
 <p>
-$대상.css("속성이름", "값")
+$대상.css("속성이름", "값")<br>
 $대상.css({속성이름:값,속성이름:값})
 </p>
 <code>$item.css("font-size" , fontSize+1);</code>
 
 <h3>핵심 03 클래스 추가</h3>
+<p>$대상.addClass("클래스 이름1 [클래스 이름2 ...]")</p>
+
 <h3>핵심 04 클래스 삭제</h3>
+<p>$대상.removeClass() //모든 클래스 삭제<br>
+$대상.removeClass("클래스이름1 [클래스이름2...]")</p>
 
 <h2>Lesson 03 미션</h2>
 <h3>미션 01 물고기 움직이기</h3>

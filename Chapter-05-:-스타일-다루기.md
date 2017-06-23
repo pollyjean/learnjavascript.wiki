@@ -25,7 +25,8 @@
 <h3>핵심 01 스타일 값 구하기</h3>
 <p>$대상.css("스타일 속성이름");<br>
 $대상.css(["스타일 속성이름", "스타일 속성이름" ...]);</p>
-<code></code>
+<code>console.log("font-size=" + $("ul.menu li").css("font-size");</code>
+<p>font-size=12px</p>
 <h3>핵심 02 스타일 값 설정하기</h3>
 <h3>핵심 03 클래스 추가</h3>
 <h3>핵심 04 클래스 삭제</h3>

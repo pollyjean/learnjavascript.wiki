@@ -1,8 +1,8 @@
 <h1>Lesson 01 스타일 소개</h1>
 <h2>스타일 종류</h2>
-<p>외부 스타일 : 헤더에 <code><link type="text/css" rel="stylesheet" href="common.css" /></code></p>
+<p>외부 스타일 : 헤더에 <code><link /></code></p>
 <p>내부 스타일 : 헤더에 <code><style type="text/css"></style></code></p>
-<p>인라인 스타일 : 본문에 직접 <code><div style=""></div></code></p>
+<p>인라인 스타일 : 본문에 직접 <code><div style="border:1px solid red"></div></code></p>
 
 <h2>스타일 다루는 방법</h2>
 <p>정적인 방법 : 작성한 스타일에 직접 변경 -> 문서 재실행</p>

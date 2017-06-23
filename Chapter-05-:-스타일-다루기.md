@@ -15,9 +15,12 @@
 
 <h3>jQuery를 활용한 스타일 다루는 방법의 특징</h3>
 <ul><li>특징 01. 스타일 위치(정적인 방법, 동적인 방법)와 관계없이 스타일 속성 접근 가능(P 189~190쪽 소스 참고)</li>
-<li>특징 02. 스타일 속성 이름을 그대로 사용 가능<br><pre><code>js: content.style.fontSize="12px" <br> jQuery: $content.css("fontSize", "12px"), $content.css("font-size", "12px");</code></pre></li>
-<li>특징 03. 여러 스타일 속성값을 쉽게 변경 가능<br><pre><code>js: content.style.fontSize="12px";content.style.border="4px solid #f00; <br> jQuery: $content.css({fontSize:"12px", border:"4px solid #f00"});</code></pre></li>
-<li>특징 04. 단위 생략 가능<br><pre><code>js: content.style.fontSize="12px" <br> jQuery: $content.css("fontSize", "12px"), $content.css("fontSize", 14);</code></pre></li>
+<li>특징 02. 스타일 속성 이름을 그대로 사용 가능<br><pre><code>js: content.style.fontSize="12px" 
+jQuery: $content.css("fontSize", "12px"), $content.css("font-size", "12px");</code></pre></li>
+<li>특징 03. 여러 스타일 속성값을 쉽게 변경 가능<br><pre><code>js: content.style.fontSize="12px";content.style.border="4px solid #f00; 
+jQuery: $content.css({fontSize:"12px", border:"4px solid #f00"});</code></pre></li>
+<li>특징 04. 단위 생략 가능<br><pre><code>js: content.style.fontSize="12px" 
+ jQuery: $content.css("fontSize", "12px"), $content.css("fontSize", 14);</code></pre></li>
 </ul>
 
 

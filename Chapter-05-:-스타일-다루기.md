@@ -26,7 +26,11 @@
 <p>$대상.css("스타일 속성이름");<br>
 $대상.css(["스타일 속성이름", "스타일 속성이름" ...]);</p>
 <code>console.log("font-size=" + $("ul.menu li").css("font-size");</code>
-<p>font-size=12px</p>
+<p>결과: font-size=12px</p>
+<code>var info = $("ul.menu li").css(["width","height"]);<br>
+console.log("width=" + info.width, "height=" + info.height);
+</code>
+<p>결과: width=300px, height=145px</p>
 <h3>핵심 02 스타일 값 설정하기</h3>
 <h3>핵심 03 클래스 추가</h3>
 <h3>핵심 04 클래스 삭제</h3>

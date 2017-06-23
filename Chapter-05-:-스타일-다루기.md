@@ -6,13 +6,17 @@
 <li>내부 스타일 : 헤더에 <code><style></style></code></li>
 <li>인라인 스타일 : 본문에 직접 <code><div style="border:1px solid red"></div></code></li>
 </ul>
+
 <h3>스타일 다루는 방법</h3>
 <ul>
 <li>정적인 방법 : 작성한 스타일에 직접 변경 -> 문서 재실행</li>
 <li>동적인 방법 : 자바스크립트와 jQuery를 이용해 스타일 변경 -> 문서 재실행 필요없음</li>
 </ul>
+
 <h3>jQuery를 활용한 스타일 다루는 방법의 특징</h3>
-<ul><li>특징 01 스타일 위치와 관계없이 스타일 속성 접근 가능
+<ul><li>특징 01. 스타일 위치(정적인 방법, 동적인 방법)와 관계없이 스타일 속성 접근 가능(P 189~190쪽 소스 참고)</li>
+<li>특징 02. 스타일 속성 이름을 그대로 사용 가능<br><code>js: content.style.fontSize="12px" / jquery: $content.css("fontSize", "12px"), $content.css("font-size", "12px");</code></li>
+<li>특징 03. 여러 스타일 속성값을 쉽게 변경 가능<br><code>js: </code></li>
 </ul>
 
 <p>인라인 스타일 접근 방법 : <code>content.style.color</code></p>

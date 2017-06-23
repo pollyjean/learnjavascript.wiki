@@ -1,8 +1,8 @@
 <h1>Chapter 05 : 스타일 다루기</h1>
 <h2>Lesson 01 스타일 소개</h2>
 <h3>스타일 종류</h3>
-<ul><li>외부 스타일 : 헤더에 <code>&lt;link /&gt;</code></li>
-<li>외부 스타일 : 헤더에 (<pre><link /></pre>)</li>
+<ul><li>외부 스타일 : 헤더에 <code>"<link />"</code></li>
+<li>외부 스타일 : 헤더에 (<code>"<link />"</code>)</li>
 <li>내부 스타일 : 헤더에 <code><style>~~</style></code></li>
 <li>인라인 스타일 : 본문에 직접 <pre><code><div style="border:1px solid red"></div></code></pre></li>
 </ul>

@@ -3,11 +3,11 @@
 * 사용자 정의 속성 : data-value 등
 ## Lesson 01 속성 소개
 ### 속성값 구하기
-* 일반 속성값 구하기 : `$(".header img").attr("src")`
-* 사용자 정의 속성값 구하기 : `$(".header img").data("name")`
+* 일반 속성 : `$(".header img").attr("src")`
+* 사용자 정의 속성 : `$(".header img").data("name")`
 ### 속성값 설정하기
-* 일반 속성값 설정하기 : `$(".header img").attr("src", "ch1.png")`
-* 사용자 정의 속성값 설정하기 : `$(".header img").data("name", "")`
+* 일반 속성 : `$(".header img").attr("src", "ch1.png")`
+* 사용자 정의 속성 : `$(".target").data("sw", "ture")`
 ## Lesson 02 핵심 내용
 ### 핵심01 속성값 구하기
 ### 핵심02 속성값 설정하기

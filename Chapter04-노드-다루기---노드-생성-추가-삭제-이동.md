@@ -127,5 +127,5 @@ $대상.html("")
 ### 미션03 [선택 메뉴 아이템 아래에 신규 메뉴 아이템 추가](https://jsfiddle.net/560dntwp/)
 ### 미션04 [선택한 메뉴 아이템 수정](https://jsfiddle.net/bvbxdwot/)
 ### 미션05 [선택한 메뉴 아이템 삭제](https://jsfiddle.net/92hbvutp/)
-### 미션06 선택한 메뉴 아이템 위치를 위로 이동
+### 미션06 [선택한 메뉴 아이템 위치를 위로 이동](https://jsfiddle.net/Lxrs7m3a/)
 ### 미션07 선택한 메뉴 아이템 위치를 아래로 이동

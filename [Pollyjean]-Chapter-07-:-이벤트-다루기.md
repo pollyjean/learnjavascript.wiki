@@ -220,5 +220,5 @@ mouseenter/mouseleave는 내부에 노드가 있어도 해당 노드에 들어�
 
 ## 예제
 
-[예제 소스](https://github.com/pollyjean/learnjavascript/blob/master/c7l3works.html)
-[예제 파일]
+[예제 소스](https://github.com/pollyjean/learnjavascript/blob/master/c7l3works.html)<br>
+[예제 파일 받기](https://github.com/pollyjean/learnjavascript/raw/master/c7l3works.zip)

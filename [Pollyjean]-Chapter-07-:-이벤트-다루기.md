@@ -215,3 +215,10 @@ mouseover/mouseout 은 내부에 노드가 있으면 그 노드에 갈때마다 
 mouseenter/mouseleave는 내부에 노드가 있어도 해당 노드에 들어올때만 이벤트를 발생한다.
 
 그래서 보통은 mouseenter/mouseleave를 사용한다. [API 문서 참조](http://api.jquery.com/mouseenter/)
+
+---
+
+## 예제
+
+[예제 소스](https://github.com/pollyjean/learnjavascript/blob/master/c7l3works.html)
+[예제 파일]

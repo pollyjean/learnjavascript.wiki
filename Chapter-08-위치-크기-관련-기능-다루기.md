@@ -21,8 +21,8 @@ var currentX = $fish.position().left+10;</code></pre>
 
 #### 핵심 02 지역(부모 노드 기준) 좌표 위치 다루기
 - 지역 위치란? 부모 좌표 노드의 left:0, top:0 위치를 시작점으로 하는 위치 값
-1. 지역 위치 구하기 : position() 메서드를 이용하여 지역 위치 값 구함
-**Q. 예제 03 [실행 화면처럼 클릭한 물고기의 지역 위치 값을 #info에 출력해 주세요.](https://jsfiddle.net/9s2sboqu/)**
+1. 지역 위치 구하기 : position() 메서드를 이용하여 지역 위치 값 구함<br><br>
+**Q. 예제 03 [실행 화면처럼 클릭한 물고기의 지역 위치 값을 #info에 출력해 주세요.](https://jsfiddle.net/9s2sboqu/)**<br><br>
 2. 지역 위치 설정하기<br><br>
 <pre>$대상.css("left 또는 top", 값)<br>$대상.css({left:값,top:값})</pre>
 ***

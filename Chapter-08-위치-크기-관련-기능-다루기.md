@@ -15,7 +15,7 @@ $대상.css("left",(parseInt($대상.css("left"))+50)+"px");<br>$대상.css("wid
 <li>일반 프로그래밍에서의 부모 좌표 노드 : 노드를 감싸고 있는 노드가 부모 노드가 되며 부모의 위치가 움직이면 자식 요소도 같이 움직임</li>
 <li>자바스크립트 DOM에서 부모 좌표 노드 : position 속성값이 absolute 또는 relative로 설정된 조상 노드 중 가장 근접한 노드가 부모 좌표 노드가 됨 (p.319 참고)</li>
 </ol>
-
+**[예제 02 #child의 좌표 기준이 되는 부모 좌표 노드의 id값을 출력해 주세요](https://jsfiddle.net/o1bhan14/)**
 
 ***
 

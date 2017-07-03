@@ -6,12 +6,6 @@
 </pre>
 <p>- jQuery에서는 이를 좀더 쉽게 구하거나 설정할 수 있는 전용 프로퍼티와 메서드를 제공함</p>
 <pre>(적용전)<br>// 물고기 위치 값 구하기<br>var currentX = parseInt($fish.css("left"))+10;<br><br>(적용후)<br>// 물고기 위치 값 구하기<br>var currentX = $fish.position().left+10;</pre>
-#### 핵심 01 부모 좌표 노드 구하기
-- 부모 좌표 노드란 특정 노드의 기준 좌표가 되는 노드
-<ol>
-<li>일반 프로그래밍에서의 부모 좌표 노드 : 노드를 감싸고 있는 노드가 부모 노드가 되며 부모의 위치가 움직이면 자식 요소도 같이 움직임</li>
-<li>자바스크립트 DOM에서 부모 좌표 노드 : position 속성값이 absolute 또는 relative로 설정된 조상 노드 중 가장 근접한 노드가 부모 좌표 노드가 됨 (p.319 참고)</li>
-</ol>
 [예제 02 #child의 좌표 기준이 되는 부모 좌표 노드의 id값을 출력해 주세요](https://jsfiddle.net/o1bhan14/)
 
 ***

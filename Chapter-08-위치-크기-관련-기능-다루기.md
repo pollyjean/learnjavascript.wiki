@@ -2,8 +2,7 @@
 ### 핵심01 노드 생성
 <pre>$대상.css("left");<br>$대상.css("width");</pre>
 <pre>
-$대상.css("left",(parseInt($대상.css("left"))+50)+"px");<br>
-$대상.css("width",(parseInt($대상.css("width"))+100)+"px");
+$대상.css("left",(parseInt($대상.css("left"))+50)+"px");<br>$대상.css("width",(parseInt($대상.css("width"))+100)+"px");
 </pre>
 
 ***

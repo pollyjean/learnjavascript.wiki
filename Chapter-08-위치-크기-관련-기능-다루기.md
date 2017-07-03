@@ -9,7 +9,7 @@ $대상.css("left",(parseInt($대상.css("left"))+50)+"px");<br>$대상.css("wid
 <pre>
 (적용전)<br>// 물고기 위치 값 구하기<br>var currentX = parseInt($fish.css("left"))+10;<br><br>(적용후)<br>// 물고기 위치 값 구하기<br>var currentX = $fish.position().left+10;
 </pre>
-### 핵심 01 부모 좌표 노드 구하기
+### ### 핵심 01 부모 좌표 노드 구하기
 - 부모 좌표 노드란 특정 노드의 기준 좌표가 되는 노드
 <ol>
 <li>일반 프로그래밍에서의 부모 좌표 노드</li>

@@ -7,10 +7,7 @@ $대상.css("left",(parseInt($대상.css("left"))+50)+"px");<br>$대상.css("wid
 </pre>
 <p>jQuery에서는 이를 좀더 쉽게 구하거나 설정할 수 있는 전용 프로퍼티와 메서드를 제공함</p>
 <pre>
-// 물고기 위치 값 구하기<br>
-var currentX = parseInt($fish.css("left"))+10;<br>
-// 물고기 위치 값 구하기<br>
-var currentX = $fish.position().left+10;
+(적용전)<br>// 물고기 위치 값 구하기<br>var currentX = parseInt($fish.css("left"))+10;<br>(적용후)<br>// 물고기 위치 값 구하기<br>var currentX = $fish.position().left+10;
 </pre>
 
 ***

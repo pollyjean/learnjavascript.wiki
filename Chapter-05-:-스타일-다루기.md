@@ -49,4 +49,4 @@ $대상.removeClass("클래스이름1 [클래스이름2...]")</p>
 
 <h2>Lesson 03 미션</h2>
 <h3><a href="https://jsfiddle.net/64uzh3pe/2/" target="_blank">미션 01 물고기 움직이기</a></h3>
-<h3><a href="">미션 01 랜덤하게 스타일 적용하기</a></h3>
+<h3><a href="https://jsfiddle.net/rj42ybpb/" target="_blank">미션 01 랜덤하게 스타일 적용하기</a></h3>

@@ -76,6 +76,32 @@ $대상.innerHeight(value)
 
 **Q. 예제 09 ["width()를 활용한 크기 변경" 버튼을 누르면 child의 크기를 width()와 height()메서드를 이용해서 200x200 크기로 변경하고 "innerWidth()를 활용한 크기 변경" 버튼을 누르면 child의 크기를 innerWidth()와 innerHeight()메서드를 이용해서 200x200 크기로 변경](https://jsfiddle.net/3zpqsox6/)**<br>
 
+#### 핵심 05 요소 스크롤 위치 다루기
+1. 스크롤 위치 구하기
+<pre><code>$대상.scrollLeft()
+$대상.scrollTop()
+</code></pre>
+
+**Q. 예제 10 [확인 버튼(#btn)을 누르면 #container 의 스크롤 위치 값을 #info 출력해 주세요.](https://jsfiddle.net/fnum3tzb/)**<br>
+
+2. 스크롤 위치 설정하기
+<pre><code>$대상.scrollLeft(위치값)
+$대상.scrollTop(위치값)
+</code></pre>
+
+**Q. 예제 11 [확인 버튼(#btn)을 누르면  현재 위치에서 왼쪽 마지막으로 서서히 스크롤 될 수 있게 0.1초에 5px만큼 이동해 주세요. 스크롤이 오른쪽 끝까지 되는 경우 타이머를 멈춰 주세요.](https://jsfiddle.net/zj0b5yf5/)**
 
 ***
 
+## Lesson 02 문서의 위치 및 크기 관련 기능
+
+#### 핵심 01 문서 크기 구하기
+<pre><code>$(document).width()
+$(document).height()
+</code></pre>
+- 문서의 크기와 너비를 구할 뿐 설정하는 기능은 없다.<br>
+**Q. 예제 01 [문서의 크기를 #info 영역에 출력해 주세요.](https://jsfiddle.net/eLhdtyaL/)**
+
+***
+
+## Lesson 03 화면의 위치 및 크기 관련 기능

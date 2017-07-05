@@ -64,5 +64,18 @@ $대상.outerHeight(true)
 
 **Q. 예제 08 [이동(#move) 버튼을 누르면 물고기(#fish)를 패널(#parent1)의 오른쪽에 정렬해 주세요. 단, 지역 좌표를 이용해 움직여 주세요.](https://jsfiddle.net/gd9s5frb/)**<br>
 
+2. 요소 크기 변경하기
+<pre><code>// 1. 기본 크기 변경하기
+$대상.width(value)
+$대상.height(value)
+</code></pre>
+<pre><code>// 2. 기본 크기 + padding 영역이 포함된 크기 변경하기
+$대상.innerWidth(value)
+$대상.innerHeight(value)
+</code></pre>
+
+**Q. 예제 09 ["width()를 활용한 크기 변경" 버튼을 누르면 child의 크기를 width()와 height()메서드를 이용해서 200x200 크기로 변경하고 "innerWidth()를 활용한 크기 변경" 버튼을 누르면 child의 크기를 innerWidth()와 innerHeight()메서드를 이용해서 200x200 크기로 변경](https://jsfiddle.net/3zpqsox6/)**<br>
+
+
 ***
 

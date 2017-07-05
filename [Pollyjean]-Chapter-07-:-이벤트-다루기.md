@@ -62,7 +62,7 @@ $('li').on('click', function(){...});
 ```
 $('.entry-title').on('click', function(e){console.log(e.eventPhase)}); // 현재 이벤트 단계 : 캡처는 1, 타깃은 2, 버블링은 3
 $('.entry-title').on('click', function(e){console.log(e.type)}); // 이벤트 이름 : 'click'
-$('.entry-title').on('click', function(e){console.log(e.target)}); // 실제 이벤트를 발생시킨 대상 : '.entry-title'
+$('.entry-title').on('click', function(e){console.log(e.target)}); // 실제 이벤트를 발생시킨 대상
 $('.entry-title').on('click', function(e){console.log(e.currentTarget)}); // 이벤트가 등록되어있는 대상
 $('.entry-title').on('click', function(e){console.log(e.cancelable)}); // 이벤트 기본 동작 취소 가능 여부 : true
 $('.entry-title').on('click', function(e){console.log(e.preventDefault() )}); // 이벤트 기본 동작 취소(예: a태그의 href 링크)

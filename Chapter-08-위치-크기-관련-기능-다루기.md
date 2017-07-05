@@ -90,7 +90,7 @@ $대상.scrollTop(위치값)
 </code></pre>
 
 **Q. 예제 11 [확인 버튼(#btn)을 누르면  현재 위치에서 왼쪽 마지막으로 서서히 스크롤 될 수 있게 0.1초에 5px만큼 이동해 주세요. 스크롤이 오른쪽 끝까지 되는 경우 타이머를 멈춰 주세요.](https://jsfiddle.net/zj0b5yf5/)**
-
+<br>
 ***
 
 ## Lesson 02 문서의 위치 및 크기 관련 기능
@@ -99,9 +99,26 @@ $대상.scrollTop(위치값)
 <pre><code>$(document).width()
 $(document).height()
 </code></pre>
-- 문서의 크기와 너비를 구할 뿐 설정하는 기능은 없다.<br>
+- 문서의 크기와 너비를 구할 뿐 설정하는 기능은 없다.<br><br>
 **Q. 예제 01 [문서의 크기를 #info 영역에 출력해 주세요.](https://jsfiddle.net/eLhdtyaL/)**
 
+
 ***
+<br>
 
 ## Lesson 03 화면의 위치 및 크기 관련 기능
+#### 핵심 01 전체 화면 크기 구하기
+<pre><code>screen.width
+screen.height</code></pre>
+
+**Q. 예제 01 [현재 화면의 해상도를 #info에 출력해 주세요.](https://jsfiddle.net/4vucv2kw/)**
+
+#### 핵심 02 유효한 전체 화면 크기 구하기
+<pre><code>screen.availWidth
+screen.availHeight</code></pre>
+
+**Q. 예제 01 [현재 화면의 해상도를 #info에 출력해 주세요.](https://jsfiddle.net/a3h14s2w/)**
+
+
+
+

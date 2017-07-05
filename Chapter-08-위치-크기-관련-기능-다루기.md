@@ -31,6 +31,15 @@ $대상.css({left:값,top:값})</code></pre>
 **Q. 예제 04 [정렬 버튼을 누르면 이미지를 정렬되게 만들어 주세요.](https://jsfiddle.net/15eh1961/1/)**<br><br>
 
 #### 핵심 03 전역 좌표 위치 다루기
-- 
+- **전역 좌표란?**  최상위 노드인 문서(document)의 left:0, top:0 위치를 시작점으로 하는 위치 값
+1. 전역 위치 값 구하기
+<pre><code>$대상.offset().left
+$대상.offset().top
+</code></pre><br><br>
+**Q. 예제 04 [실행 화면처럼 클릭한 물고기의 지역 위치 값과 전역 위치 값을 #info 영역에 출력해 주세요.](https://jsfiddle.net/zqpy2sxb/)**<br><br>
+2. 지역 위치 설정하기<br>
+
+
+
 ***
 

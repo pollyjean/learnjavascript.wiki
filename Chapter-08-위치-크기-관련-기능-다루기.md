@@ -35,11 +35,19 @@ $대상.css({left:값,top:값})</code></pre>
 1. 전역 위치 값 구하기
 <pre><code>$대상.offset().left
 $대상.offset().top
-</code></pre><br><br>
-**Q. 예제 05 [실행 화면처럼 클릭한 물고기의 지역 위치 값과 전역 위치 값을 #info 영역에 출력해 주세요.](https://jsfiddle.net/zqpy2sxb/)**<br><br>
+</code></pre><br>
+**Q. 예제 05 [실행 화면처럼 클릭한 물고기의 지역 위치 값과 전역 위치 값을 #info 영역에 출력해 주세요.](https://jsfiddle.net/zqpy2sxb/)**<br>
 2. 전역 위치 설정하기
-<pre><code>$대상.offset({left:좌표값, top:좌표값})</code></pre><br><br>
-**Q. 예제 06 [클릭한 위치로 물고기를 이동시켜 주세요. 단, 이동시 전역 좌표를 이용해 주세요.](https://jsfiddle.net/gomzhevt/2/)**<br><br>
+<pre><code>$대상.offset({left:좌표값, top:좌표값})</code></pre><br>
+**Q. 예제 06 [클릭한 위치로 물고기를 이동시켜 주세요. 단, 이동시 전역 좌표를 이용해 주세요.](https://jsfiddle.net/gomzhevt/2/)**<br>
+
+#### 핵심 04 요소의 크기 다루기
+1. 요소의 크기 구하기
+
+<pre><code>// 1. 기본 크기 구하기
+$대상.width()
+$대상.height()
+</code></pre><br><br>
 
 
 ***

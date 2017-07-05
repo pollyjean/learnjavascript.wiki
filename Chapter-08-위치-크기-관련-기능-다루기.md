@@ -46,21 +46,23 @@ $대상.offset().top
 <pre><code>// 1. 기본 크기 구하기
 $대상.width()
 $대상.height()
-</code></pre><br><br>
+</code></pre>
 <pre><code>// 2. 기본 크기 + padding 영역이 포함된 크기 구하기
 $대상.innerWidth()
 $대상.innerHeight()
-</code></pre><br><br>
+</code></pre>
 <pre><code>// 3. 기본 크기 + padding+border 영역이 포함된 크기 구하기
 $대상.outerWidth()
 $대상.outerHeight()
-</code></pre><br><br>
+</code></pre>
 <pre><code>// 4. 기본 크기 + padding+border+margin 영역이 포함된 크기 구하기
 $대상.outerWidth(true)
 $대상.outerHeight(true)
-</code></pre><br><br>
+</code></pre>
 
 **Q. 예제 07 [물고기($fish)의 기본크기, 기본 크기 + padding, 기본 크기 + padding+border, 기본 크기 + padding+border, 기본 크기 + padding+border+margin의 크기 그리고 지역 위치와 전역 위치를 출력해 주세요. ](https://jsfiddle.net/sf2fx433/)**<br>
+
+**Q. 예제 08 [이동(#move) 버튼을 누르면 물고기(#fish)를 패널(#parent1)의 오른쪽에 정렬해 주세요. 단, 지역 좌표를 이용해 움직여 주세요.](https://jsfiddle.net/gd9s5frb/)**<br>
 
 ***
 

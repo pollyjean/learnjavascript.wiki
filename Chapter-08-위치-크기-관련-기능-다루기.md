@@ -24,7 +24,7 @@ var currentX = $fish.position().left+10;</code></pre>
 1. 지역 위치 구하기 : position() 메서드를 이용하여 지역 위치 값 구함<br><br>
 **Q. 예제 03 [실행 화면처럼 클릭한 물고기의 지역 위치 값을 #info에 출력해 주세요.](https://jsfiddle.net/9s2sboqu/)**<br><br>
 2. 지역 위치 설정하기<br><br>
-<pre>$대상.css("left 또는 top", 값)<br>$대상.css({left:값,top:값})</pre>
+<pre><code>$대상.css("left 또는 top", 값)<br>$대상.css({left:값,top:값})</code></pre>
 <p>css() 메서드를 이용하여 위치값 설정하며 숫자 또는 문자열 모두 가능하고 숫자값으로 하는 경우 px단위를 붙혀 사용함</p>
 **Q. 예제 04 [정렬 버튼을 누르면 이미지를 정렬되게 만들어 주세요.](https://jsfiddle.net/15eh1961/)**<br><br>
 ***

@@ -117,8 +117,38 @@ screen.height</code></pre>
 <pre><code>screen.availWidth
 screen.availHeight</code></pre>
 
-**Q. 예제 01 [현재 화면의 해상도를 #info에 출력해 주세요.](https://jsfiddle.net/a3h14s2w/)**
+**Q. 예제 02 [현재 화면의 유효한 크기를 #info에 출력해 주세요.](https://jsfiddle.net/a3h14s2w/)**
 
+***
+<br>
 
+## Lesson 04 윈도우의 위치 및 크기 관련 기능
+#### 핵심 01 윈도우 크기 구하기
+1. 기본 크기 구하기
+<pre><code>window.innerWidth
+window.innerHeight</code></pre>
 
+2. 기본 크기 + 메뉴바 + 툴바 영역이 포함된 크기 구하기
+<pre><code>window.width()
+window.height()</code></pre>
+
+3. 기본 크기 + 메뉴바 + 툴바 + 스크롤바 영역이 포함된 크기 구하기
+<pre><code>window.outerWidth()
+window.outerHeight()</code></pre>
+
+**Q. 예제 01 [윈도우 크기를 구하는 세가지 방법을 활용해 윈도우 크기를 구한 값을 #info 영역에 출력해 주세요.](https://jsfiddle.net/e63nxhh1/)**
+
+#### 핵심 02 윈도우 크기 설정하기
+<pre><code>window.resizeTo(width,height)</code></pre>
+- resizeTo() 메서드는 window.open() 메서드에 의해 만들어진 윈도우만 크기 변경 할 수 있음
+
+**Q. 예제 02 [현재 윈도우 크기 변경 테스트](https://jsfiddle.net/myu40va7/)**
+
+**Q. 예제 03 [크기변경(#resize) 버튼을 누르면 새롭게 만든 윈도우 크기가 랜덤되게 만들어 주세요.](https://jsfiddle.net/ofxss5kd/)**
+
+#### 핵심 03 윈도우 리사이징 이벤트 처리
+<pre><code>window.on("resize",function{e});</code></pre>
+- resizeTo() 메서드는 window.open() 메서드에 의해 만들어진 윈도우만 크기 변경 할 수 있음
+
+**Q. 예제 04 [윈도우 크기가 변경되는 경우 현재 윈도우 크기를 실행화면처럼 #info에 출력해 주세요.](https://jsfiddle.net/tgwwkmqu/)**
 

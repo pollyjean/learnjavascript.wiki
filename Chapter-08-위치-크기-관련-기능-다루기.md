@@ -104,7 +104,6 @@ $(document).height()
 
 
 ***
-<br>
 
 ## Lesson 03 화면의 위치 및 크기 관련 기능
 #### 핵심 01 전체 화면 크기 구하기
@@ -120,7 +119,6 @@ screen.availHeight</code></pre>
 **Q. 예제 02 [현재 화면의 유효한 크기를 #info에 출력해 주세요.](https://jsfiddle.net/a3h14s2w/)**
 
 ***
-<br>
 
 ## Lesson 04 윈도우의 위치 및 크기 관련 기능
 #### 핵심 01 윈도우 크기 구하기
@@ -151,4 +149,38 @@ window.outerHeight()</code></pre>
 - resizeTo() 메서드는 window.open() 메서드에 의해 만들어진 윈도우만 크기 변경 할 수 있음
 
 **Q. 예제 04 [윈도우 크기가 변경되는 경우 현재 윈도우 크기를 실행화면처럼 #info에 출력해 주세요.](https://jsfiddle.net/tgwwkmqu/)**
+
+#### 핵심 04 윈도우 위치 다루기
+1. 윈도우 위치 구하기
+<pre><code>window.screenLeft
+window.screenTop</code></pre>
+- 화면에서 윈도우(브라우저) 위치 값을 구할 수 있음
+
+2. 윈도우 위치 설정하기
+<pre><code>window.moveTo(dx,dy)
+window.moveBy(dx,dy)</code></pre>
+- moveTo() : 화면에서 윈도우를 dx, dy 위치로 움직일 수 있음
+- moveBy() : 현재 윈도우 위치에서 dx, dy만큼 윈도우를 움직일 수 있음<br>
+<U>※ resizeTo() 메서드처럼 window.open() 메서드에 의해 만들어진 윈도우만 이동할 수 있음</U><br>
+
+**Q. 예제 05 [이동(#move)버튼을 누르면 새롭게 만든 윈도우 위치를 화면 오른쪽에 정렬해 주세요.](https://jsfiddle.net/ufyojuxr/)**
+
+#### 핵심 05 윈도우 스크롤 다루기
+1. 스크롤 위치 구하기
+<pre><code>window.pageXOffset
+window.pageYOffset</code></pre>
+
+2. 스크롤 위치 설정하기
+<pre><code>window.scrollTo(x,y)
+window.scrollBy(x,y)</code></pre>
+- scrollTo() : 윈도우 영역에서 스크롤 위치를 x, y 위치로 움직임
+- scrollBy() : 윈도우 영역의 현재 스크롤 위치에서 x, y만큼 스크롤을 움직임
+
+3. 스크롤 이벤트 처리하기
+<pre><code>$(window).on("scroll",function(){});</code></pre>
+- 윈도우 영역에서 스크롤이 될때마다 scroll 이벤트 발생
+
+**Q. 예제 06 [웹브라우저의 스크롤이 일어날 때 스크롤 위치 값을 #info에 출력해 주세요. 그리고 TOP 버튼을 누르면 화면 최상위로 이동하게 해주세요.](https://jsfiddle.net/2b64fLhj/)**
+
+
 

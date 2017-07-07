@@ -182,5 +182,24 @@ window.scrollBy(x,y)</code></pre>
 
 **Q. 예제 06 [웹브라우저의 스크롤이 일어날 때 스크롤 위치 값을 #info에 출력해 주세요. 그리고 TOP 버튼을 누르면 화면 최상위로 이동하게 해주세요.](https://jsfiddle.net/2b64fLhj/)**
 
+***
 
+## Lesson 05 마우스의 위치 및 크기 관련 기능
+#### 핵심 01 클릭한 전역 위치 구하기
+1. 윈도우를 기주능로 하는 전역 위치
+<pre><code>mouseEvent.clientX
+mouseEvent.clientY</code></pre>
+
+2. 문서를 기준으로 하는 전역 위치
+<pre><code>mouseEvent.pageX
+mouseEvent.pageY</code></pre>
+
+**Q. 예제 01 [패널(#panel)에서 클릭한 전역 위치 값, 페이지 위치 값을 #info에 출력해 주세요.](https://jsfiddle.net/htdv9pms/)**
+
+#### 핵심 02 클릭한 지역 위치 구하기
+<pre><code>var offsetX = e.pageX - $(타깃).offset().left;
+var offsetY = e.pageY - $(타깃).offset().top;</code></pre>
+- **클릭한 지역 위치란?** 클릭한 대상을 기준으로 하는 마우스 커서 위치
+
+**Q. 예제 02 [패널(#panel) 여역의 클릭한 위치로 물고기(#fish)를 이동시켜 주세요. 클릭한 위치정보를 #info에 출력해 주세요.](https://jsfiddle.net/sLc87f21/)**
 

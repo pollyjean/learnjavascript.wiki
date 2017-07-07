@@ -186,7 +186,7 @@ window.scrollBy(x,y)</code></pre>
 
 ## Lesson 05 마우스의 위치 및 크기 관련 기능
 #### 핵심 01 클릭한 전역 위치 구하기
-1. 윈도우를 기주능로 하는 전역 위치
+1. 윈도우를 기준으로 하는 전역 위치
 <pre><code>mouseEvent.clientX
 mouseEvent.clientY</code></pre>
 
@@ -203,3 +203,9 @@ var offsetY = e.pageY - $(타깃).offset().top;</code></pre>
 
 **Q. 예제 02 [패널(#panel) 여역의 클릭한 위치로 물고기(#fish)를 이동시켜 주세요. 클릭한 위치정보를 #info에 출력해 주세요.](https://jsfiddle.net/sLc87f21/)**
 
+***
+
+## Lesson 06 미션
+**미션 01 심플 배너 만들기<br>
+[방법 01 left 속성을 이용하는 풀이](https://jsfiddle.net/9w7sb6zd/)
+[방법 02 margin-left 이용하는 풀이](https://jsfiddle.net/9w7sb6zd/)**

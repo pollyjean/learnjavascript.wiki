@@ -207,5 +207,5 @@ var offsetY = e.pageY - $(타깃).offset().top;</code></pre>
 
 ## Lesson 06 미션
 **미션 01 심플 배너 만들기<br>
-[방법 01 left 속성을 이용하는 풀이](https://jsfiddle.net/9w7sb6zd/)
-[방법 02 margin-left 이용하는 풀이](https://jsfiddle.net/9w7sb6zd/)**
+방법 01 [left 속성을 이용하는 풀이](https://jsfiddle.net/9w7sb6zd/1/)<br>
+방법 02 [margin-left 이용하는 풀이](https://jsfiddle.net/br6g61ao/)**

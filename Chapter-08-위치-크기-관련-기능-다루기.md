@@ -134,6 +134,8 @@ window.height()</code></pre>
 <pre><code>window.outerWidth()
 window.outerHeight()</code></pre>
 
+- [브라우저 크기 참고](http://zzznara2.tistory.com/622)
+
 **Q. 예제 01 [윈도우 크기를 구하는 세가지 방법을 활용해 윈도우 크기를 구한 값을 #info 영역에 출력해 주세요.](https://jsfiddle.net/e63nxhh1/)**
 
 #### 핵심 02 윈도우 크기 설정하기

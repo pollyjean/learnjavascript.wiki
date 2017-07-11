@@ -142,7 +142,7 @@ window.outerHeight()</code></pre>
 <pre><code>window.resizeTo(width,height)</code></pre>
 - resizeTo() 메서드는 window.open() 메서드에 의해 만들어진 윈도우만 크기 변경 할 수 있음
 
-**Q. 예제 02 [현재 윈도우 크기 변경 테스트](https://jsfiddle.net/myu40va7/)**
+**Q. 예제 02 [현재 윈도우 크기 변경 테스트](https://jsfiddle.net/myu40va7/1/)**
 
 **Q. 예제 03 [크기변경(#resize) 버튼을 누르면 새롭게 만든 윈도우 크기가 랜덤되게 만들어 주세요.](https://jsfiddle.net/ofxss5kd/)**
 

@@ -148,7 +148,6 @@ window.outerHeight()</code></pre>
 
 #### 핵심 03 윈도우 리사이징 이벤트 처리
 <pre><code>window.on("resize",function{e});</code></pre>
-- resizeTo() 메서드는 window.open() 메서드에 의해 만들어진 윈도우만 크기 변경 할 수 있음
 
 **Q. 예제 04 [윈도우 크기가 변경되는 경우 현재 윈도우 크기를 실행화면처럼 #info에 출력해 주세요.](https://jsfiddle.net/tgwwkmqu/)**
 

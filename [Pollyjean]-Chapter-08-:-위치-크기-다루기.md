@@ -39,3 +39,12 @@ $('div').position().top;
 $('div').css('top', 20);
 $('div').css({top: 20, left: '10px'});
 ```
+
+### document 기준 위치(문서 기준 전역 좌표) 구하기
+
+화면 기준이 아닌 전체 HTML 문서 기준 좌표
+
+```
+$('div').offset().left; // 전체 문서에서 div 왼쪽 끝 위치
+$('div').offset().top; // 전체 문서에서 div 위쪽 끝 위치
+```

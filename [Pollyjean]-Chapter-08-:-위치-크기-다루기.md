@@ -48,3 +48,40 @@ $('div').css({top: 20, left: '10px'});
 $('div').offset().left; // 전체 문서에서 div 왼쪽 끝 위치
 $('div').offset().top; // 전체 문서에서 div 위쪽 끝 위치
 ```
+
+### document 기준 위치(문서 기준 전역 좌표) 설정하기
+
+이런 방법으로 오브젝트를 움직일 수 있으나,<br>
+보통은 부모노드를 기준으로 좌표를 변경하는 방식으로 한다.
+
+```
+$('div').offset({left:100,top:200});
+```
+
+### 요소의 크기 다루기
+
+크기에 관련된 영역들은
+
+* Element Size
+* Padding
+* border
+* margin
+
+```
+// Element Size
+$('div').width();
+$('div').height();
+
+// Element Size + Padding
+$('div').innerWidth();
+$('div').innerHeight();
+
+// Element Size + Padding + Border
+$('div').outerWidth();
+$('div').outerHeight();
+
+// Element Size + Padding + Border + Margin
+$('div').outerWidth(true);
+$('div').outerHeight(true);
+
+```

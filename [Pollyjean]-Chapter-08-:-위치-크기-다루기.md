@@ -168,7 +168,7 @@ window.resizeTo(200,300) // 팝업의 크기를 가로 200px, 세로 300px 변�
 모바일에서 가로 세로 화면 회전 시 유용
 
 ```
-$(window).on('resize', function(e) {
+$(window).on('resize', function() {
   ...
 });
 ```
@@ -201,4 +201,12 @@ window.pageYOffeset // 문서의 세로축 위치
 ```
 window.scrollTo(100,200) // 화면에서 100(왼쪽부터), 200(윗쪽부터) 위치로 스크롤
 window.scrollBy(10,20) // 화면에서 10(왼쪽부터), 20(윗쪽부터) 만큼 스크롤
+```
+
+스크롤 발생시 이벤트
+
+```
+$(window).on('scroll', function() {
+  ...
+});
 ```

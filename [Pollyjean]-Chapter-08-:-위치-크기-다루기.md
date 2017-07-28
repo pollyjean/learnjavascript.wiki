@@ -210,3 +210,27 @@ $(window).on('scroll', function() {
   ...
 });
 ```
+
+---
+
+## Lesson 05 : 마우스의 위치 및 크기 관련 기능
+
+### 화면에서 위치 구하기
+
+```
+$('img').click(function(e){
+console.log(e.clientX) // window 기준 마우스 X좌표
+console.log(e.clientY) // window 기준 마우스 Y좌표
+console.log(e.pageX) // document 기준 마우스 X좌표
+console.log(e.pageY) // document 기준 마우스 Y좌표
+});
+```
+
+### 클릭한 대상을 기준으로 하는 위치 구하기
+
+```
+$('img').click(function(e){
+console.log(e.pageX - $(this).offset().left) // document 기준 마우스 X좌표
+console.log(e.pageY - $(this).offset().top) // document 기준 마우스 Y좌표
+});
+```

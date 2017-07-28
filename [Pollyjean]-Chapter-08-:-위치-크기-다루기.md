@@ -136,3 +136,29 @@ screen.height // 모니터 전체 높이
 screen.availWidth // 모니터 작업 영역 전체 폭 (작업표시줄 제외)
 screen.availHeight // 모니터 작업 영역 전체 높이 (작업표시줄 제외)
 ```
+
+---
+
+## Lesson 04 : 윈도우의 위치 및 크기 관련 기능
+
+### 기본 크기 구하기
+
+보이는 화면 영역의 크기 구하기
+
+```
+window.innerWidth; // 보이는 화면 영역 내부 폭 
+window.innerHeight; // 보이는 화면 영역 내부 높이
+$(window).width(); // 메뉴바 툴바 포함한 보이는 영역 폭
+$(window).height(); // 메뉴바 툴바 포함한 보이는 영역 높이
+window.outerWidth; // 메뉴바 툴바 스크롤바 포함한 보이는 영역 폭 
+window.outerHeight; // 메뉴바 툴바 스크롤바 포함한 보이는 영역 높이
+```
+
+### 윈도우 크기 설정하기
+
+`window.open()` 으로 만든 윈도우(팝업)의 크기만 변경 할 수 있다.
+
+```
+window.resizeTo(200,300) // 팝업의 크기를 가로 200px, 세로 300px 변경한다.
+```
+

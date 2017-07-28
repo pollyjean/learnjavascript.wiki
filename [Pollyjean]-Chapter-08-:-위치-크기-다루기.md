@@ -108,3 +108,31 @@ $('div').scrollTop(); // 보이는 영역 윗쪽 끝에서 자식의 안보이�
 $('div').scrollLeft('5px'); // 보이는 영역 왼쪽 끝에서 자식의 안보이는 영역 왼쪽 끝 방향으로 5px 이동
 $('div').scrollTop('10px'); // 보이는 영역 윗쪽 끝에서 자식의 안보이는 영역 윗쪽 끝 방향으로 10px 이동
 ```
+
+---
+
+## Lesson 02 : 문서의 위치 및 크기 관련 기능
+
+document : html 문서 전체 - 안보이는 부분도 포함<br>
+screen : 모니터 화면 크기
+window : 화면에 보이는 영역만
+
+### 문서의 크기
+
+```
+$(document).width();
+$(document).height();
+```
+
+---
+
+## Lesson 03 : 화면의 위치 및 크기 관련 기능
+
+javascript에서 기본 제공하는 기능
+
+```
+screen.width // 모니터 전체 폭
+screen.height // 모니터 전체 높이
+screen.availWidth // 모니터 작업 영역 전체 폭 (작업표시줄 제외)
+screen.availHeight // 모니터 작업 영역 전체 높이 (작업표시줄 제외)
+```

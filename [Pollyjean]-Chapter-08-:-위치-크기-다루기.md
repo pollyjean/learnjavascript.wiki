@@ -192,6 +192,13 @@ window.moveBy(10,20) // 화면에서 10(왼쪽부터), 20(윗쪽부터) 만큼 �
 document 영역의 스크롤 위치 구하기
 
 ```
-window.pageXOffeset
-window.pageYOffeset
+window.pageXOffeset // 문서의 가로축 위치
+window.pageYOffeset // 문서의 세로축 위치
+```
+
+스크롤 위치 움직이기
+
+```
+window.scrollTo(100,200) // 화면에서 100(왼쪽부터), 200(윗쪽부터) 위치로 스크롤
+window.scrollBy(10,20) // 화면에서 10(왼쪽부터), 20(윗쪽부터) 만큼 스크롤
 ```

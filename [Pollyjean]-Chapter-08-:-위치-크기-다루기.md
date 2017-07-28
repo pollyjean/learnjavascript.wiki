@@ -58,7 +58,7 @@ $('div').offset().top; // 전체 문서에서 div 위쪽 끝 위치
 $('div').offset({left:100,top:200});
 ```
 
-### 요소의 크기 다루기
+### 요소의 크기 알아보기
 
 크기에 관련된 영역들은
 
@@ -83,5 +83,25 @@ $('div').outerHeight();
 // Element Size + Padding + Border + Margin
 $('div').outerWidth(true);
 $('div').outerHeight(true);
+```
 
+### 요소의 크기 조정
+
+```
+// Element Size
+$('div').width(200);
+$('div').height(300);
+
+// Element Size + Padding
+$('div').innerWidth(200);
+$('div').innerHeight(300);
+```
+
+### 요소의 스크롤 위치 알아보기
+
+부모보다 자식이 더 큰 상태에서 `overflow:hidden` 또는 `overflow:scroll` 등의 큰 요소를 가리는 상태가 되면 스크롤 위치를 다룰 수 있습니다.
+
+```
+$('div').scrollLeft(); // 보이는 영역 왼쪽 끝에서 자식의 안보이는 영역 왼쪽 끝 까지의 거리(x축)
+$('div').scrollTop(); // 보이는 영역 윗쪽 끝에서 자식의 안보이는 영역 윗쪽 끝 까지의 거리(y축)
 ```

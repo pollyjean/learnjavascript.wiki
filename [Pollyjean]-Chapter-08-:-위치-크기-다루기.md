@@ -186,3 +186,12 @@ window.screenTop // 화면 위쪽 긑에서의 창의 위치
 window.moveTo(100,200) // 화면에서 100(왼쪽부터), 200(윗쪽부터) 위치로 창 이동
 window.moveBy(10,20) // 화면에서 10(왼쪽부터), 20(윗쪽부터) 만큼 창 이동
 ```
+
+### 윈도우 스크롤 다루기
+
+document 영역의 스크롤 위치 구하기
+
+```
+window.pageXOffeset
+window.pageYOffeset
+```

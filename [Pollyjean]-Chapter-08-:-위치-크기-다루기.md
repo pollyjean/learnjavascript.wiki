@@ -113,9 +113,9 @@ $('div').scrollTop('10px'); // 보이는 영역 윗쪽 끝에서 자식의 안�
 
 ## Lesson 02 : 문서의 위치 및 크기 관련 기능
 
-document : html 문서 전체 - 안보이는 부분도 포함<br>
-screen : 모니터 화면 크기
-window : 화면에 보이는 영역만
+* document : html 문서 전체 - 안보이는 부분도 포함
+* screen : 모니터 화면 크기
+* window : 화면에 보이는 영역만
 
 ### 문서의 크기
 

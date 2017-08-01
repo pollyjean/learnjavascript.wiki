@@ -7,4 +7,5 @@
 ### Chapter 05 : [스타일 다루기](https://github.com/pollyjean/learnjavascript/wiki/%5BPollyjean%5D-Chapter-05-:-%EC%8A%A4%ED%83%80%EC%9D%BC-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
 ### Chapter 06 : [속성 다루기](https://github.com/pollyjean/learnjavascript/wiki/%5BPollyjean%5D-Chapter-06-:-%EC%86%8D%EC%84%B1-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
 ### Chapter 07 : [이벤트 다루기](https://github.com/pollyjean/learnjavascript/wiki/%5BPollyjean%5D-Chapter-07-:-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
-### Chapter 08 : [위치/크기 관련 기능 다루기](https://github.com/pollyjean/learnjavascript/wiki/%5BPollyjean%5D-Chapter-09-:-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%ED%9A%A8%EA%B3%BC-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
+### Chapter 08 : [위치/크기 관련 기능 다루기](https://github.com/pollyjean/learnjavascript/wiki/%5BPollyjean%5D-Chapter-08-:-%EC%9C%84%EC%B9%98-%ED%81%AC%EA%B8%B0-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
+### Chapter 09 : [애니메이션 기능 다루기](https://github.com/pollyjean/learnjavascript/wiki/%5BPollyjean%5D-Chapter-09-:-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%ED%9A%A8%EA%B3%BC-%EB%8B%A4%EB%A3%A8%EA%B8%B0)

@@ -1,14 +1,20 @@
 # 자바스크립트 + jQuery
-## Chapter 01 : [자바스크립트 DOM](https://github.com/pollyjean/learnjavascript/wiki/chapter-01-:-%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-DOM)
-## Chapter 02 : [jQuery 소개](https://github.com/pollyjean/learnjavascript/wiki/%5BPollyjean%5D-Chapter-02-:-jQuery)
-## Chapter 03 : [노드 다루기 / 노드 찾기](https://github.com/pollyjean/learnjavascript/wiki/Chapter03-%EB%85%B8%EB%93%9C-%EB%8B%A4%EB%A3%A8%EA%B8%B0---%EB%85%B8%EB%93%9C-%EC%B0%BE%EA%B8%B0)
-## Chapter 04 : [노드 다루기 / 노드 생성/추가/삭제/이동](https://github.com/pollyjean/learnjavascript/wiki/Chapter04-%EB%85%B8%EB%93%9C-%EB%8B%A4%EB%A3%A8%EA%B8%B0---%EB%85%B8%EB%93%9C-%EC%83%9D%EC%84%B1-%EC%B6%94%EA%B0%80-%EC%82%AD%EC%A0%9C-%EC%9D%B4%EB%8F%99)
-## Chapter 05 : [스타일 다루기](https://github.com/pollyjean/learnjavascript/wiki/Chapter-05-:-%EC%8A%A4%ED%83%80%EC%9D%BC-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
-## Chapter 06 : [속성 다루기](https://github.com/pollyjean/learnjavascript/wiki/%5Bapple%5D-Chapter06-%EC%86%8D%EC%84%B1-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
-## Chapter 07 : [이벤트 다루기](https://github.com/pollyjean/learnjavascript/wiki/%5BPollyjean%5D-Chapter-07-:-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
-## Chapter 08 : [위치 크기 관련 기능 다루기](https://github.com/pollyjean/learnjavascript/wiki/Chapter-08-%EC%9C%84%EC%B9%98-%ED%81%AC%EA%B8%B0-%EA%B4%80%EB%A0%A8-%EA%B8%B0%EB%8A%A5-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
-## Chapter 09 : [애니메이션 효과 다루기]
+
+## jQuery
+### Chapter 01 : [자바스크립트 DOM](https://github.com/pollyjean/learnjavascript/wiki/chapter-01-:-%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-DOM)
+### Chapter 02 : [jQuery 소개](https://github.com/pollyjean/learnjavascript/wiki/%5BPollyjean%5D-Chapter-02-:-jQuery)
+### Chapter 03 : [노드 다루기 / 노드 찾기](https://github.com/pollyjean/learnjavascript/wiki/Chapter03-%EB%85%B8%EB%93%9C-%EB%8B%A4%EB%A3%A8%EA%B8%B0---%EB%85%B8%EB%93%9C-%EC%B0%BE%EA%B8%B0)
+### Chapter 04 : [노드 다루기 / 노드 생성/추가/삭제/이동](https://github.com/pollyjean/learnjavascript/wiki/Chapter04-%EB%85%B8%EB%93%9C-%EB%8B%A4%EB%A3%A8%EA%B8%B0---%EB%85%B8%EB%93%9C-%EC%83%9D%EC%84%B1-%EC%B6%94%EA%B0%80-%EC%82%AD%EC%A0%9C-%EC%9D%B4%EB%8F%99)
+### Chapter 05 : [스타일 다루기](https://github.com/pollyjean/learnjavascript/wiki/Chapter-05-:-%EC%8A%A4%ED%83%80%EC%9D%BC-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
+### Chapter 06 : [속성 다루기](https://github.com/pollyjean/learnjavascript/wiki/%5Bapple%5D-Chapter06-%EC%86%8D%EC%84%B1-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
+### Chapter 07 : [이벤트 다루기](https://github.com/pollyjean/learnjavascript/wiki/%5BPollyjean%5D-Chapter-07-:-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
+### Chapter 08 : [위치 크기 관련 기능 다루기](https://github.com/pollyjean/learnjavascript/wiki/Chapter-08-%EC%9C%84%EC%B9%98-%ED%81%AC%EA%B8%B0-%EA%B4%80%EB%A0%A8-%EA%B8%B0%EB%8A%A5-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
+### Chapter 09 : [애니메이션 효과 다루기]
 
 ---
 
-# 
+## Javascript Class 단위 프로그래밍
+
+---
+
+## Javascript 객체지향 프로그래밍

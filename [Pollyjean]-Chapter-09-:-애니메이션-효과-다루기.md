@@ -68,3 +68,16 @@ $('div').slideUp(300); // 300밀리초 동안 사라짐 'slow', 'normal','fast �
 $('div').slideUp(300, function(){...}); // 300밀리초 후, 효과가 완료되면 function() 실행
 $('div').slideUp(300, 'swing'); // 움직임의 속도를 조절하는 easing 함수 조절, easing 함수 플러그인 있음
 ```
+
+#### 리터럴 객체를 이용한 애니메이션 메서드 옵션
+
+순서에 상관없이 '옵션 : 값' 형식으로 각 기능을 사용 할 수 있다
+
+```
+$target.show({
+  easing: "swing",
+  duration: 2000,
+  start: function(){...},
+  complete: function(){...}
+});
+```

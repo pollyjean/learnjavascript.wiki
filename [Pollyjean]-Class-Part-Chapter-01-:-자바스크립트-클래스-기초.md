@@ -6,4 +6,4 @@
 
 * 함수 Function
 * 지역변수 Local Variable, 전역변수 Global Variable
-* 매개변수가 있는 함수 `function()` [참고](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Functions/Default_parameters)
+* 매개변수가 있는 함수 `function()` [(참고)](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Functions/Default_parameters)

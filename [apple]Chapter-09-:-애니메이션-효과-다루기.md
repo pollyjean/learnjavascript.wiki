@@ -11,12 +11,12 @@
 $대상.show();
 $대상.show([duration][,complete])
 $대상.show(duration[, easing] [, complete])
-$대상.show([options])
+$대상.show(options)
 
 $대상.hide();
 $대상.hide([duration][,complete])
-$대상.hide(duration[, easing] [, complete])
-$대상.hide([options])
+$대상.hide([duration] [, easing] [, complete])
+$대상.hide(options)
 </code>
 </pre>
 * duration : 효과가 지속될 시간 값
@@ -53,6 +53,21 @@ $대상.fadeOut([options])
 </pre>
 
 <a href="">예제 03 fadeIn()메서드와 fadeOut()메서드를 이용해 나타나고 사라지는 효과를 만들어주세요. 단 애니메이션 시간은 6초로 하고 나타날때는 "easeInQuint" 이징 효과를, 사라질 때는 "easeOutQuint" 이징 효과를 적용해 주세요. 또한 애니메이션이 끝난 후 각각 "fadeIn 완료"와 "fadeOut 완료" 메시지를 출력해 주세요.</a>
+
+### 슬라이드 업/다운 효과
+<pre>
+<code>
+$대상.slideUp();
+$대상.slideUp([duration] [,complete])
+$대상.slideUp([duration] [, easing] [, complete])
+$대상.slideUp([options])
+
+$대상.slideDown();
+$대상.slideDown([duration][,complete])
+$대상.slideDown([duration] [, easing] [, complete])
+$대상.slideDown(options)
+</code>
+</pre>
 
 
 

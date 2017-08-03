@@ -28,13 +28,32 @@ $대상.hide([options])
 ***********************
 ### 이징 함수 소개와 활용법
 #### 이징 함수란? 
-<p>예를 들면 처음에는 느리게 움직이다가 시간이 지날수록 서서히 빠르게 움직이게 한다거나 용수철과 같이 튀어오르는 움직임도 easing 에 포함<br>jQuery 에는 기본적으로 swing 과 linear 라는 두 개의 easing 함수가 내장되어있음.</p>
+예를 들면 처음에는 느리게 움직이다가 시간이 지날수록 서서히 빠르게 움직이게 한다거나 용수철과 같이 튀어오르는 움직임도 easing 에 포함
+#### jQuery 에는 기본적으로 swing 과 linear 라는 두 개의 easing 함수가 내장되어있음.
+<a href="https://jqueryui.com/easing/">https://jqueryui.com/easing/</a>
 
 #### 다양한 효과를 제공하는 'jQuery Easing' 플러그인
-<a href="https://jqueryui.com/easing/">https://jqueryui.com/easing/</a>
+<a href="http://gsgd.co.uk/sandbox/jquery/easing/">http://gsgd.co.uk/sandbox/jquery/easing/</a>
 ***********************
 <a href="">예제 02 show(), hide()메서드를 이용해 나타나고 사라지는 효과를 만들어주세요. 단, 애니메이션 시간은 6초로 하고 나타날때는 easeInElastic 사라질때는 easeOutElastic 이징 효과를 적용해주세요.</a>
-<a href="http://gsgd.co.uk/sandbox/jquery/easing/">http://gsgd.co.uk/sandbox/jquery/easing/</a>
+
+### 페이드 인/아웃 효과
+<pre>
+<code>
+$대상.fadeIn();
+$대상.fadeIn([duration][,complete])
+$대상.fadeIn(duration[, easing] [, complete])
+$대상.fadeIn([options])
+
+$대상.fadeOut();
+$대상.fadeOut([duration][,complete])
+$대상.fadeOut(duration[, easing] [, complete])
+$대상.fadeOut([options])
+</code>
+</pre>
+
+<a href="">예제 03 fadeIn()메서드와 fadeOut()메서드를 이용해 나타나고 사라지는 효과를 만들어주세요. 단 애니메이션 시간은 6초로 하고 나타날때는 "easeInQuint" 이징 효과를, 사라질 때는 "easeOutQuint" 이징 효과를 적용해 주세요. 또한 애니메이션이 끝난 후 각각 "fadeIn 완료"와 "fadeOut 완료" 메시지를 출력해 주세요.</a>
+
 
 
 

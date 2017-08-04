@@ -105,6 +105,16 @@ done옵션은 jquery 1.8에서 추가했습니다.
 <a href="https://jsfiddle.net/6abndj3s/" target="_blank">hide 버튼 클릭시 hide()메서드를 이용해 티깃을 사라지게 만들어주세요. 단, 애니메이션 시간은 6초로 하고. 또한 진행률과
  남은 시간 그리고 진행률에 따른 투명 값을 다음 실행화면처럼 #info에 출력해 주세요.</a>
 
+## Lesson03 사용자 정의 애니메이션 효과
+
+### 사용자 정의 애니메이션 효과 만들기
+<pre>
+<code>
+$대상.animate(properties, options)
+$대상.animate(properties[, duration][, easing],[, complete])
+</code>
+</pre>
+
 
 
 

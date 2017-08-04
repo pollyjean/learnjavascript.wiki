@@ -35,7 +35,6 @@ $대상.hide(options)
 #### 다양한 효과를 제공하는 'jQuery Easing' 플러그인
 <a href="http://gsgd.co.uk/sandbox/jquery/easing/">http://gsgd.co.uk/sandbox/jquery/easing/</a>
 ***********************
-<a href="">예제 02 show(), hide()메서드를 이용해 나타나고 사라지는 효과를 만들어주세요. 단, 애니메이션 시간은 6초로 하고 나타날때는 easeInElastic 사라질때는 easeOutElastic 이징 효과를 적용해주세요.</a>
 
 ### 페이드 인/아웃 효과
 <pre>
@@ -52,7 +51,7 @@ $대상.fadeOut([options])
 </code>
 </pre>
 
-<a href="">예제 03 fadeIn()메서드와 fadeOut()메서드를 이용해 나타나고 사라지는 효과를 만들어주세요. 단 애니메이션 시간은 6초로 하고 나타날때는 "easeInQuint" 이징 효과를, 사라질 때는 "easeOutQuint" 이징 효과를 적용해 주세요. 또한 애니메이션이 끝난 후 각각 "fadeIn 완료"와 "fadeOut 완료" 메시지를 출력해 주세요.</a>
+<a href="https://jsfiddle.net/xhv8tdsj/">예제 03 fadeIn()메서드와 fadeOut()메서드를 이용해 나타나고 사라지는 효과를 만들어주세요. 단 애니메이션 시간은 6초로 하고 나타날때는 "easeInQuint" 이징 효과를, 사라질 때는 "easeOutQuint" 이징 효과를 적용해 주세요. 또한 애니메이션이 끝난 후 각각 "fadeIn 완료"와 "fadeOut 완료" 메시지를 출력해 주세요.</a>  -- 효과 플러그인은 인크루드 안함..
 
 ### 슬라이드 업/다운 효과
 <pre>
@@ -68,6 +67,40 @@ $대상.slideDown([duration] [, easing] [, complete])
 $대상.slideDown(options)
 </code>
 </pre>
+
+### opptions 활용하기
+<pre>
+<code>
+$대상.기본효과메서드(options)
+
+duration 
+형태 : number, string
+초깃값 : 400
+easing
+형태 : string
+초깃값 : swing
+사용할 이징 함수 이름을 지정합니다.
+step
+형태 : function(Number now, Tween tween)
+애니메이션의 프레임이 진행될 때 호출되는 함수입니다.
+현재 애니메이션 프레임에 적용된 스타일 속성값을 알아낼 때 주로 사용합니다.
+complete
+형태 : function()
+애니메이션 완료 후 실행할 함수입니다.
+start 
+형태 : function(Promise animation)
+애니메이션이 시작할 때 호출되는 함수입니다.
+시작 전 애니메이션에 필요한 초깃값을 설정할 때 주로 사용합니다. 또한 조건에 따라 애니메이션을 멈출 수 있습니다.
+progress
+형태 : function(promise animation, progress, remainingMs)
+step 옵션과 동이랗게  애니메ㅣㅇ션의 프레임이 진행될 때 호출되는 함수
+progress 옵션은 jQuery 1.8에서 추가됐으며 애니메이션 
+</code>
+</pre>
+
+
+
+
 
 
 

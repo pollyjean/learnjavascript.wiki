@@ -44,16 +44,40 @@
 
 #### 자바스크립트에서 클래스
 
-명시적으로 클래스가 있지 않지만 자바스크립트를 클래스처럼 사용하는 방법이 있다.
+자바스크립트에는 기본적으로 제공하는 클래스란 개념이 없지만 스크립트를 클래스처럼 사용하는 방법들이 있다.
 
-**리터럴 방식**
+##### 리터럴 방식
+
 ```
 var instance = {
   prop1 : value1,
   prop2 : value2,
 
   method1 : function() { ... },
-  method2 : function() { ... )
+  method2 : function() { ... }
 }
 ```
 
+##### 함수 방식
+
+```
+function classnames() {
+  this.prop1 = value1,
+  this.prop2 = value2,
+
+  this.method1 = function() { ... },
+  this.method2 = function() { ... }
+}
+```
+
+##### 프로토타입 방식
+
+```
+function classnames() {
+  this.prop1 = value1;
+  this.prop2 = value2;
+}
+
+classnames.prototype.method1 = function() { ... }
+classnames.prototype.method2 = function() { ... }
+```

@@ -112,8 +112,17 @@ done옵션은 jquery 1.8에서 추가했습니다.
 <code>
 $대상.animate(properties, options)
 $대상.animate(properties[, duration][, easing],[, complete])
+
+$img.animate({
+        opacity:0
+    }, 6000, function(){
+        alert("애니메이션 완료");
+    }
+});
 </code>
 </pre>
+
+
 
 
 

@@ -24,7 +24,7 @@ $대상.hide(options)
 * complete : 효과 완료됐을 때 호출할 콜백 함수
 * option : duration, easing, complete 매개변수를 하나의 객체로 묶어 간결하게 매개변수를 전달할 수 있습니다. 
 
-<a href="https://jsfiddle.net/7y0tp4w7/">예제01 show(), hide() 메서드를 이용해 나타나고 사라지는 효과 만들어주세요. 단 애니메이션 시간은 6초로 하고 애니메이션이 끝나면 각각 'show완료'와 'hide완료'메시지를 출력해 주세요</a>
+<a href="https://jsfiddle.net/7y0tp4w7/" target="_blank">예제01 show(), hide() 메서드를 이용해 나타나고 사라지는 효과 만들어주세요. 단 애니메이션 시간은 6초로 하고 애니메이션이 끝나면 각각 'show완료'와 'hide완료'메시지를 출력해 주세요</a>
 ***********************
 ### 이징 함수 소개와 활용법
 #### 이징 함수란? 

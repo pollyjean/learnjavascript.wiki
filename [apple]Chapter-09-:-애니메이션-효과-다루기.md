@@ -94,9 +94,15 @@ start
 progress
 형태 : function(promise animation, progress, remainingMs)
 step 옵션과 동이랗게  애니메ㅣㅇ션의 프레임이 진행될 때 호출되는 함수
-progress 옵션은 jQuery 1.8에서 추가됐으며 애니메이션 
+progress 옵션은 jQuery 1.8에서 추가됐으며 애니메이션 진행률 및 남은 애니메이션 시간을 알 수 있습니다.
+done
+형태 : function (Promise animation, Boolean jumpedToEnd)
+complete 옵션과 동일하게 애니메이션 완료 후 호출되는 함수입니다.
+done옵션은 jquery 1.8에서 추가했습니다.
 </code>
 </pre>
+
+<a href=""></a>
 
 
 

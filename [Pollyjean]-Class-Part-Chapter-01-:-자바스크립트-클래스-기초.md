@@ -126,7 +126,7 @@ var user = {
   name : '냉장고',
   year : 2016,
   showInfo : function() {
-    document.write("name = " + this.name + ", year = " + this.year);
+    console.log("name = " + this.name + ", year = " + this.year);
   }
 }
 

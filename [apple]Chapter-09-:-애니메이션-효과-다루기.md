@@ -123,10 +123,13 @@ $img.animate({
 </code>
 </pre>
 
-<a href="https://jsfiddle.net/vzpnz9ye/" target="_blank">예제01</a><br>
+<a href="https://jsfiddle.net/vzpnz9ye/" target="_blank">예제01</a> animate()를 활용해 페이드 인/아웃 효과만들기<br>
 <a href="https://jsfiddle.net/9akyv2aq/" target="_blank">예제02</a> animate()를 활용해 상요자 정의 효과 만들기
 <small>버튼을 누르면 타깃을 화면에서 보이지 않게 만들어주세요. 단 애니메이션 시간은 6초, 사라지는 최종 위치는 left와 top이 500, 200입니다. 이징함수는 easeOutQuint를 사용해주세요. 애니메이션이 완료되면  "애니메이션 종료" 메시지를 출력해 주세요.
 </small>
+
+### 애니메이션 효과 멈추기
+<pre><code>$대상.stop()</code></pre>
 
 
 

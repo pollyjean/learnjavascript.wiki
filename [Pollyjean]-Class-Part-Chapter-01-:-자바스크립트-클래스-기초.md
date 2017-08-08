@@ -114,3 +114,19 @@ var instance2 = new classnames();
 
 ## Lesson 03 : 객체 리터럴 방식으로 클래스 만들기
 
+값이 변하는 '변수'가 아닌 값이 고정된 '상수'도 아닌 프로그래밍 언어상에서 값 그 자체, 초깃값 [(리터럴 ?)](http://egloos.zum.com/namelessja/v/2692466)
+
+자바스크립트에서는 중괄호(`{ name : 'abc' }`)를 사용해서 표현한다.
+
+### 사용법
+
+```
+// 클래스 정의 및 인스턴스 생성
+var user = {
+  name : '냉장고',
+  year : 2016,
+  showInfo : function() { ... }
+}
+
+// 접근하기
+user.showInfo();

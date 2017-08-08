@@ -30,10 +30,10 @@ $대상.hide(options)
 #### 이징 함수란? 
 예를 들면 처음에는 느리게 움직이다가 시간이 지날수록 서서히 빠르게 움직이게 한다거나 용수철과 같이 튀어오르는 움직임도 easing 에 포함
 #### jQuery 에는 기본적으로 swing 과 linear 라는 두 개의 easing 함수가 내장되어있음.
-<a href="https://jqueryui.com/easing/">https://jqueryui.com/easing/</a>
+<a href="https://jqueryui.com/easing/" target="_blank">https://jqueryui.com/easing/</a>
 
 #### 다양한 효과를 제공하는 'jQuery Easing' 플러그인
-<a href="http://gsgd.co.uk/sandbox/jquery/easing/">http://gsgd.co.uk/sandbox/jquery/easing/</a>
+<a href="http://gsgd.co.uk/sandbox/jquery/easing/" target="_blank">http://gsgd.co.uk/sandbox/jquery/easing/</a>
 ***********************
 
 ### 페이드 인/아웃 효과

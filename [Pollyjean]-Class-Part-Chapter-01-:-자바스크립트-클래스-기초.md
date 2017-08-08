@@ -125,8 +125,11 @@ var instance2 = new classnames();
 var user = {
   name : '냉장고',
   year : 2016,
-  showInfo : function() { ... }
+  showInfo : function() {
+    document.write("name = " + this.name + ", year = " + this.year);
+  }
 }
 
 // 접근하기
-user.showInfo();
+user.showInfo(); 
+```

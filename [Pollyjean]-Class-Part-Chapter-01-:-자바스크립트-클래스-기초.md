@@ -214,7 +214,8 @@ function showInfo(userInfo) {
 ### jQuery 객체 리터럴
 
 ```
-$('div').css('position', 'absolute');
-$('div').css('left', 100);
-$('div').css('top', 100);
+var $logo = $('.octicon-mark-github');
+$logo.css('position', 'relation');
+$logo.css('left', 50);
+$logo.css('top', 40);
 ```

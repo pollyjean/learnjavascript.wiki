@@ -214,6 +214,7 @@ function showInfo(userInfo) {
 ### jQuery 객체 리터럴
 
 ```
+// 구글 로고 옮기기
 var jq = document.createElement('script');
 jq.src = "//ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js";
 document.getElementsByTagName('head')[0].appendChild(jq);
@@ -221,7 +222,23 @@ document.getElementsByTagName('head')[0].appendChild(jq);
 jQuery.noConflict();
 
 var $logo = jQuery('.logocont');
-$logo.css('position', 'relation');
+$logo.css('position', 'relation'); // jQuery를 세번이나 실행해야 한다.
 $logo.css('left', 50);
 $logo.css('top', 40);
+```
+
+```
+// 구글 로고 옮기기
+var jq = document.createElement('script');
+jq.src = "//ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js";
+document.getElementsByTagName('head')[0].appendChild(jq);
+// ... give time for script to load, then type.
+jQuery.noConflict();
+
+var $logo = jQuery('.logocont');
+$logo.css({
+  "position": "relative",
+  "left": 50,
+  "top": 40
+}); // jQuery 한번만 실행하면 된다.
 ```

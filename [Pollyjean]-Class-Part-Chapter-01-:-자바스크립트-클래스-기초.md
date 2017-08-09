@@ -144,8 +144,32 @@ user.showInfo();
 내부 접근은 점(.)으로 한다. 이것은 함수 방식이나 프로토타입 방식도 동일하다.
 
 ```
-// 객체에 접근하기
-user.name
-user.age
-user.showInfo()
+// 객체에 접근하기 결과(콘솔 출력)
+user.name // 냉장고
+user.year // 2016
+user.showInfo() // name = 냉장고, year = 2016
 ```
+
+jQuery에서 기능을 사용할 때도 접근연산자 점(.)을 쓴다.
+
+```
+$('div').css('font-size', '20px'); // $()인 함수에 매개변수 'div'를 넣어서 인스턴스(객체)를 만들어 호출, css 메서드에 접근해서 기능을 호출
+```
+
+객체 내부에서 자신의 프로퍼티와 메서드에 접근할때는 this 와 점(.)을 사용한다.
+
+```
+var instance = {
+  prop1 : value1,
+  prop2 : value2,
+
+  method1 : function(){
+    console.log(this.prop1);
+    this.method2();
+  },
+  method2 : function(){
+    console.log('hello');
+  }
+}
+```
+

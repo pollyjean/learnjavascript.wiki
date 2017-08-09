@@ -153,7 +153,8 @@ user.showInfo() // name = 냉장고, year = 2016
 jQuery에서 기능을 사용할 때도 접근연산자 점(.)을 쓴다.
 
 ```
-$('div').css('font-size', '20px'); // $()인 함수에 매개변수 'div'를 넣어서 인스턴스(객체)를 만들어 호출, css 메서드에 접근해서 기능을 호출
+// $()인 함수에 매개변수 'div'를 넣어서 인스턴스(객체)를 만들어 호출, css 메서드에 접근해서 기능을 호출
+$('div').css('font-size', '20px'); 
 ```
 
 객체 내부에서 자신의 프로퍼티와 메서드에 접근할때는 this 와 점(.)을 사용한다.
@@ -173,3 +174,47 @@ var instance = {
 }
 ```
 
+### 예제
+
+일단 스킵...
+
+### 객체 리터럴 방식의 특징
+
+정의와 동시에 인스턴스(객체)가 자동으로 만들어지기 때문에 인스턴스를 따로 안만들어도 되지만 대신 인스턴스를 하나밖에 만들지 못한다.
+
+데이터 재사용 보다는 여러개의 데이터를 묶어서 보관하거나 함수에 매개변수로 전달할때 주로 사용한다.
+
+```
+// 함수로 값 전달하는 함수
+function showInfo(name, year, local, price) {
+  console.log('이름 = '+name+', 연도 = '+year+', 지역 = '+local+', 가격 = '+price);
+}
+
+showInfo('냉장고', 2016, '서울', 1000000);
+```
+
+```
+// 객체 리터럴 - 변수의 위치에 상관없이 값을 설정 할 수 있다
+var userInfo = {
+  name : '냉장고',
+  year : 2016,
+  local : '서울',
+  price : 1000000
+}
+
+// 함수 호출 - 다른 객체 리터럴을 만들어 이렇게 호출하면 된다.
+showInfo(userInfo)
+
+// 함수에서 데이터 사용
+function showInfo(userInfo) {
+  console.log('이름 = '+userInfo.name+', 연도 = '+userInfo.year+', 지역 = '+userInfo.local+', 가격 = '+userInfo.price);
+}
+```
+
+### jQuery 객체 리터럴
+
+```
+$('div').css('position', 'absolute');
+$('div').css('left', 100);
+$('div').css('top', 100);
+```

@@ -220,7 +220,7 @@ document.getElementsByTagName('head')[0].appendChild(jq);
 // ... give time for script to load, then type.
 jQuery.noConflict();
 
-var $logo = $('.octicon-mark-github');
+var $logo = $('.logocont');
 $logo.css('position', 'relation');
 $logo.css('left', 50);
 $logo.css('top', 40);

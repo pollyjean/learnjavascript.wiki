@@ -176,8 +176,8 @@ var instance = {
 
 ### 예제
 
-(탭메뉴 예제1)[https://jsfiddle.net/2mo42g8p/6/]
-(탭메뉴 예제2)[https://jsfiddle.net/2mo42g8p/7/]
+(객체 리터럴 방식 탭메뉴)[https://jsfiddle.net/2mo42g8p/6/]
+(탭메뉴 두개로)[https://jsfiddle.net/2mo42g8p/7/]
 
 ### 객체 리터럴 방식의 특징
 

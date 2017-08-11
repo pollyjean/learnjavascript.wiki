@@ -176,7 +176,7 @@ var instance = {
 
 ### 예제
 
-일단 스킵...
+(탭메뉴 예제1)[https://jsfiddle.net/2mo42g8p/]
 
 ### 객체 리터럴 방식의 특징
 

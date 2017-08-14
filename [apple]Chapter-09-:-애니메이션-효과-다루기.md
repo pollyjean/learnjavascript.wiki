@@ -104,7 +104,7 @@ $img.animate({
 ***********************
 <a href="https://jsfiddle.net/z28cypas/1/">미션01</a> 애니메이션을 적용해 물고기 움직이기<br>
 <a href="https://jsfiddle.net/khornp6v/3/">미션02</a> 부드럽게 움직이는 심플배너 만들기<br>
-<a href="https://jsfiddle.net/z28cypas/">미션03</a> 부드럽게 움직이는 스크롤
+<a href="https://jsfiddle.net/ft1soz7u/">미션03</a> 부드럽게 움직이는 스크롤
 
 
 

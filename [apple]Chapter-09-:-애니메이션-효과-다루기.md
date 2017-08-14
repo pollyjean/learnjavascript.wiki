@@ -101,7 +101,8 @@ $img.animate({
 <pre><code>$대상.stop()</code></pre>
 <a href="https://jsfiddle.net/3kq7dpqb/" target="_blank">예제03</a> stop버튼을 누르면 동작중인 애니메이션 효과가 멈추도록 만들어주세요.<br>
 
-<a href="https://jsfiddle.net/z28cypas/">미션01</a> 애니메이션을 적용해 물고기 움직이기<br>
+***********************
+<a href="https://jsfiddle.net/z28cypas/1/">미션01</a> 애니메이션을 적용해 물고기 움직이기<br>
 <a href="https://jsfiddle.net/z28cypas/">미션02</a> 부드럽게 움직이는 심플배너 만들기<br>
 <a href="https://jsfiddle.net/z28cypas/">미션03</a> 애니메이션을 적용해 물고기 움직이기
 

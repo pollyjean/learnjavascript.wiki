@@ -10,12 +10,12 @@
 <code>
 $대상.show();
 $대상.show([duration][,complete])
-$대상.show(duration[, easing] [, complete])
+$대상.show([duration][,easing][,complete])
 $대상.show(options)
 
 $대상.hide();
 $대상.hide([duration][,complete])
-$대상.hide([duration] [, easing] [, complete])
+$대상.hide([duration][,easing][,complete])
 $대상.hide(options)
 </code>
 </pre>

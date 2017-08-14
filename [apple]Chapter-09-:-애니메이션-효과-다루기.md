@@ -80,7 +80,7 @@ $대상.slideDown(options)
 <pre>
 <code>
 $대상.animate(properties, options)
-$대상.animate(properties[, duration][, easing],[, complete])
+$대상.animate(properties[,duration][,easing][,complete])
 
 $img.animate({
         opacity:0

@@ -99,7 +99,7 @@ $img.animate({
 
 ### 애니메이션 효과 멈추기
 <pre><code>$대상.stop()</code></pre>
-
+<a href="https://jsfiddle.net/3kq7dpqb/" target="_blank">예제03</a> stop버튼을 누르면 동작중인 애니메이션 효과가 멈추도록 만들어주세요.<br>
 
 
 

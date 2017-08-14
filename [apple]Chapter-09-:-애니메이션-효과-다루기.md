@@ -34,6 +34,9 @@ $대상.hide(options)
 
 #### 다양한 효과를 제공하는 'jQuery Easing' 플러그인
 <a href="http://gsgd.co.uk/sandbox/jquery/easing/" target="_blank">http://gsgd.co.uk/sandbox/jquery/easing/</a>
+
+#### 심도있는 easing 설명
+<a href="http://easings.net/ko#" target="_blank">http://easings.net/ko#</a>
 ***********************
 
 ### 페이드 인/아웃 효과
@@ -46,7 +49,7 @@ $대상.fadeIn([options])
 
 $대상.fadeOut();
 $대상.fadeOut([duration][,complete])
-$대상.fadeOut(duration[, easing] [, complete])
+$대상.fadeOut(duration[,easing] [, complete])
 $대상.fadeOut([options])
 </code>
 </pre>

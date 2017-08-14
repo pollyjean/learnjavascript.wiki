@@ -24,7 +24,7 @@ $대상.hide(options)
 * complete : 효과 완료됐을 때 호출할 콜백 함수
 * option : duration, easing, complete 매개변수를 하나의 객체로 묶어 간결하게 매개변수를 전달할 수 있습니다. 
 
-<a href="https://jsfiddle.net/7y0tp4w7/" target="_blank">예제01 show(), hide() 메서드를 이용해 나타나고 사라지는 효과 만들어주세요. 단 애니메이션 시간은 6초로 하고 애니메이션이 끝나면 각각 'show완료'와 'hide완료'메시지를 출력해 주세요</a>
+<a href="https://jsfiddle.net/7y0tp4w7/" target="_blank">예제01</a> show(), hide() 메서드를 이용해 나타나고 사라지는 효과 만들어주세요. 단 애니메이션 시간은 6초로 하고 애니메이션이 끝나면 각각 'show완료'와 'hide완료'메시지를 출력해 주세요
 ***********************
 ### 이징 함수 소개와 활용법
 #### 이징 함수란? 
@@ -54,7 +54,7 @@ $대상.fadeOut(options)
 </code>
 </pre>
 
-<a href="https://jsfiddle.net/xhv8tdsj/">예제 03 fadeIn()메서드와 fadeOut()메서드를 이용해 나타나고 사라지는 효과를 만들어주세요. 단 애니메이션 시간은 6초로 하고 나타날때는 "easeInQuint" 이징 효과를, 사라질 때는 "easeOutQuint" 이징 효과를 적용해 주세요. 또한 애니메이션이 끝난 후 각각 "fadeIn 완료"와 "fadeOut 완료" 메시지를 출력해 주세요.</a>  -- 효과 플러그인은 인크루드 안함..
+<a href="https://jsfiddle.net/xhv8tdsj/">예제 03</a> fadeIn()메서드와 fadeOut()메서드를 이용해 나타나고 사라지는 효과를 만들어주세요. 단 애니메이션 시간은 6초로 하고 나타날때는 "easeInQuint" 이징 효과를, 사라질 때는 "easeOutQuint" 이징 효과를 적용해 주세요. 또한 애니메이션이 끝난 후 각각 "fadeIn 완료"와 "fadeOut 완료" 메시지를 출력해 주세요.  -- 효과 플러그인은 인크루드 안함..
 
 ### 슬라이드 업/다운 효과
 <pre>
@@ -71,8 +71,8 @@ $대상.slideDown(options)
 </code>
 </pre>
 
-<a href="https://jsfiddle.net/6abndj3s/" target="_blank">hide 버튼 클릭시 hide()메서드를 이용해 티깃을 사라지게 만들어주세요. 단, 애니메이션 시간은 6초로 하고. 또한 진행률과
- 남은 시간 그리고 진행률에 따른 투명 값을 다음 실행화면처럼 #info에 출력해 주세요.</a>
+<a href="https://jsfiddle.net/6abndj3s/" target="_blank">예제04</a> hide 버튼 클릭시 hide()메서드를 이용해 티깃을 사라지게 만들어주세요. 단, 애니메이션 시간은 6초로 하고. 또한 진행률과
+ 남은 시간 그리고 진행률에 따른 투명 값을 다음 실행화면처럼 #info에 출력해 주세요.
 
 ## Lesson03 사용자 정의 애니메이션 효과
 
@@ -100,6 +100,11 @@ $img.animate({
 ### 애니메이션 효과 멈추기
 <pre><code>$대상.stop()</code></pre>
 <a href="https://jsfiddle.net/3kq7dpqb/" target="_blank">예제03</a> stop버튼을 누르면 동작중인 애니메이션 효과가 멈추도록 만들어주세요.<br>
+
+<a href="https://jsfiddle.net/z28cypas/">미션01</a> 애니메이션을 적용해 물고기 움직이기<br>
+<a href="https://jsfiddle.net/z28cypas/">미션02</a> 부드럽게 움직이는 심플배너 만들기<br>
+<a href="https://jsfiddle.net/z28cypas/">미션03</a> 애니메이션을 적용해 물고기 움직이기
+
 
 
 

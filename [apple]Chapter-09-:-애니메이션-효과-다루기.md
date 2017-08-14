@@ -44,13 +44,13 @@ $대상.hide(options)
 <code>
 $대상.fadeIn();
 $대상.fadeIn([duration][,complete])
-$대상.fadeIn(duration[, easing] [, complete])
-$대상.fadeIn([options])
+$대상.fadeIn([duration][,easing][,complete])
+$대상.fadeIn(options)
 
 $대상.fadeOut();
 $대상.fadeOut([duration][,complete])
-$대상.fadeOut(duration[,easing] [, complete])
-$대상.fadeOut([options])
+$대상.fadeOut([duration][,easing][,complete])
+$대상.fadeOut(options)
 </code>
 </pre>
 
@@ -60,48 +60,14 @@ $대상.fadeOut([options])
 <pre>
 <code>
 $대상.slideUp();
-$대상.slideUp([duration] [,complete])
-$대상.slideUp([duration] [, easing] [, complete])
-$대상.slideUp([options])
+$대상.slideUp([duration][,complete])
+$대상.slideUp([duration][,easing][,complete])
+$대상.slideUp(options)
 
 $대상.slideDown();
 $대상.slideDown([duration][,complete])
-$대상.slideDown([duration] [, easing] [, complete])
+$대상.slideDown([duration][,easing][,complete])
 $대상.slideDown(options)
-</code>
-</pre>
-
-### opptions 활용하기
-<pre>
-<code>
-$대상.기본효과메서드(options)
-
-duration 
-형태 : number, string
-초깃값 : 400
-easing
-형태 : string
-초깃값 : swing
-사용할 이징 함수 이름을 지정합니다.
-step
-형태 : function(Number now, Tween tween)
-애니메이션의 프레임이 진행될 때 호출되는 함수입니다.
-현재 애니메이션 프레임에 적용된 스타일 속성값을 알아낼 때 주로 사용합니다.
-complete
-형태 : function()
-애니메이션 완료 후 실행할 함수입니다.
-start 
-형태 : function(Promise animation)
-애니메이션이 시작할 때 호출되는 함수입니다.
-시작 전 애니메이션에 필요한 초깃값을 설정할 때 주로 사용합니다. 또한 조건에 따라 애니메이션을 멈출 수 있습니다.
-progress
-형태 : function(promise animation, progress, remainingMs)
-step 옵션과 동이랗게  애니메ㅣㅇ션의 프레임이 진행될 때 호출되는 함수
-progress 옵션은 jQuery 1.8에서 추가됐으며 애니메이션 진행률 및 남은 애니메이션 시간을 알 수 있습니다.
-done
-형태 : function (Promise animation, Boolean jumpedToEnd)
-complete 옵션과 동일하게 애니메이션 완료 후 호출되는 함수입니다.
-done옵션은 jquery 1.8에서 추가했습니다.
 </code>
 </pre>
 

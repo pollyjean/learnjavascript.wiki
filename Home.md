@@ -15,6 +15,10 @@
 
 ## Javascript Class 단위 프로그래밍
 
+### Chapter 01 자바스크립트 클래스 기초
+
+#### [클래스 소개부터 함수 리터럴 방식 클래스 만들기 까지](https://github.com/pollyjean/learnjavascript/wiki/%5BPollyjean%5D-Class-Part-Chapter-01-:-%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%ED%81%B4%EB%9E%98%EC%8A%A4-%EA%B8%B0%EC%B4%88-(Part-1))
+
 ---
 
 ## Javascript 객체지향 프로그래밍

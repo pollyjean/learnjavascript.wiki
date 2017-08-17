@@ -230,7 +230,7 @@ $logo.css('top', 40);
 ```
 
 ```
-// 구글 로고 옮기기
+// 구글 로고 옮기기 객체 리터럴 버전
 var $logo = jQuery('.logocont');
 $logo.css({
   "position": "relative",

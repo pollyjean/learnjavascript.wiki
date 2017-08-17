@@ -220,7 +220,7 @@ var jq = document.createElement('script');
 jq.src = "//ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js";
 document.getElementsByTagName('head')[0].appendChild(jq);
 // ... give time for script to load, then type.
-//jQuery.noConflict();
+jQuery.noConflict();
 
 // 구글 로고 옮기기
 var $logo = jQuery('.logocont');
@@ -235,7 +235,7 @@ var jq = document.createElement('script');
 jq.src = "//ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js";
 document.getElementsByTagName('head')[0].appendChild(jq);
 // ... give time for script to load, then type.
-//jQuery.noConflict();
+jQuery.noConflict();
 
 var $logo = jQuery('.logocont');
 $logo.css({

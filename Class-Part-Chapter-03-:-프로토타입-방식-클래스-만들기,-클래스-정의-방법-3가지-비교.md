@@ -106,5 +106,5 @@
  var 인스턴스 = new 클래스 이름();</code>
 </pre>
 
-[예제02 함수 단위 코딩을 프로토타입 클래스로 변경하기](https://jsfiddle.net/z8crm4tn/)<br>
+[예제02 함수 단위 코딩을 프로토타입 클래스로 변경하기](https://jsfiddle.net/z8crm4tn/1/)<br>
 [예제03 프로토타입 클래스로 두 개의 탭메뉴 만들기](https://jsfiddle.net/m5t7v9ov/)

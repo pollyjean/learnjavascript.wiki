@@ -90,17 +90,21 @@
 </pre>
 
 ### 7_객체 내부에서 프로퍼티와 메서드 접근 방법
-- 인스턴스 생성 후 접근 연산자를 이용함
+- 현재 객체 자신을 나타내는 this라는 키워드와 접근 연산자 점(.)을 사용함
 <pre>
  <code>function 클래스이름() {
   this.프로퍼티1 = 초기값;
   this.프로퍼티2 = 초기값;
  }
 
- 클래스이름.prototype.메서드1=function(){};
- 클래스이름.prototype.메서드2=function(){};
+ 클래스이름.prototype.메서드1=function(){
+  alert(this.프로퍼티1);
+  this.메서드2();
+ };
 
- var 인스턴스 = new 클래스 이름();
- 인스턴스.프로퍼티1;
- 인스턴스.메서드1()</code>
+ 클래스이름.prototype.메서드2=function(){};
+ var 인스턴스 = new 클래스 이름();</code>
 </pre>
+
+[예제02 함수 단위 코딩을 프로토타입 클래스로 변경하기](https://jsfiddle.net/m5t7v9ov/)<br>
+[예제03 프로토타입 클래스로 두 개의 탭메뉴 만들기](https://jsfiddle.net/m5t7v9ov/)

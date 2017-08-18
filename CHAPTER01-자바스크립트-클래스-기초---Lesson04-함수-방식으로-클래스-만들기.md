@@ -130,8 +130,8 @@ var 인스턴스1 = new 클래스 이름();
 </code>
 </pre>
 
-<a href="">예제02</a> 함수 단위 코딩으로 만들어진 탭메뉴를 함수 방식 클래스로 만들어 주세요.<br>
-<a href="">미션02</a> 계산기를 클래스로 만들기<br>
+<a href="">예제02</a> 함수 단위 코딩으로 만들어진 탭메뉴를 함수 방식 클래스로 만들어 주세요. - code 에 book3_ch1_lesson04_ex02_탭메뉴를 함수 방식 클래스.zip 참고<br>
+<a href="https://jsfiddle.net/jg54otjq/">미션02</a> 계산기를 클래스로 만들기 - code 에 book3_ch1_mission_02_계산기를_클래스로만들기_v1.zip 참고<br>
 <a href="">미션03</a> 심플 갤러리를 클래스로 만들기
 
 

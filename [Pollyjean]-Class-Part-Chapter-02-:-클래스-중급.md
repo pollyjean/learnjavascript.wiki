@@ -16,7 +16,7 @@ MyClass.prototype.method1 = function() {
 }
 
 var my1 = new MyClass();
-my1.method();
+my1.method1();
 ```
 
 #### this가 만들어지는 경우
@@ -31,3 +31,41 @@ my1.method();
 
 
 ### 일반 함수에서 this
+
+전역 객체인 window 가 저장
+
+```
+var data = 10;
+
+function outer() {
+  this.data = 20;
+  data = 30;
+  
+  console.log('data = ' + data);
+  console.log('this.data = ' + this.data);
+  console.log('window.data = ' + window.data);
+}
+
+outer();
+```
+
+### 중첩 함수에서 this
+
+역시 전역 객체인 window가 저장
+
+```
+var data = 10;
+
+function outer() {
+  function inner() {
+    this.data = 20;
+    data = 30;
+  
+    console.log('data = ' + data);
+    console.log('this.data = ' + this.data);
+    console.log('window.data = ' + window.data);
+  }
+}
+
+outer();
+```

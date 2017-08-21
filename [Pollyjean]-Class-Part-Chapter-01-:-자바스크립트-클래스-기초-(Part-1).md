@@ -383,6 +383,6 @@ TabMenu.prototype.setSelectItem() = function(){...};
 [갤러리 2단계](https://jsfiddle.net/dpg0yu37/1/)
 
 ### 미션 04 : 탭매뉴 기능 추가하기
-[원본 소스](https://jsfiddle.net/52534bmj/)
-[탭메뉴 기능 추가](https://jsfiddle.net/52534bmj/1)
+[원본 소스](https://jsfiddle.net/52534bmj/)<br>
+[탭메뉴 기능 추가](https://jsfiddle.net/52534bmj/1)<br>
 [기능 추가 2](https://jsfiddle.net/52534bmj/2/)

@@ -248,14 +248,21 @@ function User() {
   this.year = "2016";
 
   this.showInfo = function(){ // this로 메서드 생성
-    console.log("name = " + this.name + ", year = " + this.year);
+    console.log("name = " + this.name + ", year = " + this.year); // 내부에서 프로퍼티 메소드 접근시 this 사용
   } 
 }
 
 // 인스턴스 생성
 var user = new User();
 
-// 메서드 호출
+// 메서드 접근(호출);
 user.showInfo();
+
+// 프로퍼티 접근
+user.year;
+
 ```
+
+### 예제
+
 

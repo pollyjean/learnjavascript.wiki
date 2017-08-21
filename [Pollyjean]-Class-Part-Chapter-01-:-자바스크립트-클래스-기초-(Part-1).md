@@ -228,3 +228,32 @@ $logo.css({
   "top": 40
 }); // jQuery 한번만 실행하면 된다.
 ```
+
+---
+
+## Lesson 04 : 함수 방식으로 클래스 만들기
+
+### 사용법
+
+프로퍼티와 메서드는 자기자신을 나타내는 this(`this.`)에 정의 해야 한다.<br>
+보통의 함수와 클래스가 있는 함수는 둘다 function을 써서 구분이 힘들다.<br>
+그래서 일반적으로 함수는 첫글자를 소문자, 클래스는 첫글자를 대문자로 구분해서 사용한다.
+
+```
+// 클래스 정의
+function User() {
+  this.name = "냉장고"; // this로 프로퍼티 생성
+  this.year = "2016";
+
+  this.showInfo = function(){ // this로 메서드 생성
+    console.log("name = " + this.name + ", year = " + this.year);
+  } 
+}
+
+// 인스턴스 생성
+var user = new User();
+
+// 메서드 호출
+user.showInfo();
+```
+

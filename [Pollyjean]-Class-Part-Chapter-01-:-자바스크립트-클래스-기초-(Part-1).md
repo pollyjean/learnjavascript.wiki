@@ -329,3 +329,6 @@ var user1 = new User();
 user.showInfo();
 ```
 
+### 예제
+
+[프로토타입 방식 탭메뉴](https://jsfiddle.net/2asjw3mk/3/)<br>

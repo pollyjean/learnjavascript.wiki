@@ -379,3 +379,4 @@ TabMenu.prototype.setSelectItem() = function(){...};
 [계산기](https://jsfiddle.net/xxkesdb5/)
 
 ### 미션 03 : 갤러리 만들기
+[갤러리 1단계](https://jsfiddle.net/dpg0yu37/)

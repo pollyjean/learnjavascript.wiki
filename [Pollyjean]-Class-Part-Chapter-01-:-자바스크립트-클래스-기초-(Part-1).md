@@ -301,3 +301,31 @@ tabMenu1.initEvent();
 tabMenu1.setSelectItem();
 ...
 ```
+
+---
+
+## Lesson 05 : 프로토타입 방식으로 클래스 만들기
+
+프로토타입은 프로퍼티는 this를 통해서, 메서드는 prototype이라는 프로퍼티에 정의하는 구조로 되어있다.<br>
+함수방식과 마찬가지로 클래스 이름이 생성자이고 내부에서 자신의 프로퍼티, 메소드에 접근하는 방법이 this 인 것도 동일하다.<br>
+jQuery도 프로토타입 방식으로 만들어짐.
+
+```
+function User(){
+  //프로퍼티 정의
+  this.name = "냉장고";
+  this.year = 2016;
+}
+
+// 메서드 정의 - 생성자 밖에서 prototype이라는 프로퍼티에 만든다.
+User.prototype.showInfo = function(){
+  console.log('name = '+this.name+', year = '+this.year);
+}
+
+// 인스턴스 생성
+var user1 = new User();
+
+// 메서드 호출
+user.showInfo();
+```
+

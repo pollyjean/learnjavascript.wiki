@@ -267,3 +267,4 @@ user.year;
 
 [클래스 함수 방식 탭메뉴](https://jsfiddle.net/66x5qgk7/5/)<br>
 [탭메뉴 두개로](https://jsfiddle.net/66x5qgk7/6/)
+[좀 더 간단하게](https://jsfiddle.net/66x5qgk7/9/)

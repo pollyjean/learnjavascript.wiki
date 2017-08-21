@@ -265,4 +265,5 @@ user.year;
 
 ### 예제
 
-
+[클래스 함수 방식 탭메뉴](https://jsfiddle.net/66x5qgk7/5/)<br>
+[탭메뉴 두개로](https://jsfiddle.net/66x5qgk7/6/)

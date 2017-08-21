@@ -335,3 +335,44 @@ user.showInfo();
 [프로토타입 방식 탭메뉴](https://jsfiddle.net/2asjw3mk/3/)<br>
 [탭매뉴 두개로](https://jsfiddle.net/2asjw3mk/4/)<br>
 [초기화를 생성자 내부 호출](https://jsfiddle.net/2asjw3mk/6/)
+
+### 특징
+
+#### 코드 재사용 가능
+
+함수 기반 클래스와 동일하게 여러개의 인스턴스를 생성하여 코드를 재사용 할 수 있다
+
+```
+var tabMenu1 = new TabMenu('#tabMenu1');
+var tabMenu2 = new TabMenu('#tabMenu2');
+```
+
+#### 메서드 공유 가능
+
+함수 기반 클래스와 달리 프로토타입 방식은 메서드를 prototype에서 미리 선언하여 공유한다.<br>
+인스턴스를 많이 선언해도 하나의 메서드를 공유해서 쓰기 때문에 메모리를 절약할 수 있다.<br>
+그래서 jQuery 등 스크립트 라이브러리에서 많이 사용한다.
+
+```
+var tabMenu1 = new TabMenu("#tabMenu1");
+var tabMenu2 = new TabMenu("#tabMenu2");
+
+// 메서드를 공유함
+TabMenu.prototype.init() = function(){...}; 
+TabMenu.prototype.initEvent() = function(){...}; 
+TabMenu.prototype.setSelectItem() = function(){...};
+
+```
+
+#### 상속 구현 가능
+
+---
+
+## 미션
+
+### 미션 01 : 구구단
+
+[1단계](https://jsfiddle.net/yaz9x4yw/)<br>
+[2단계](https://jsfiddle.net/yaz9x4yw/1/)
+
+### 미션 02 : 계산기

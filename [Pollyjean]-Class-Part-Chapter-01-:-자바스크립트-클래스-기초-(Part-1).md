@@ -268,3 +268,36 @@ user.year;
 [클래스 함수 방식 탭메뉴](https://jsfiddle.net/66x5qgk7/5/)<br>
 [탭메뉴 두개로](https://jsfiddle.net/66x5qgk7/6/)<br>
 [클래스 매개변수를 써서 좀 더 간단하게](https://jsfiddle.net/66x5qgk7/9/)
+
+### 특징
+
+#### 장점 : 코드 재사용 가능
+
+생성자와 매개변수만 바꾸면 여러개의 독립된 인스턴스를 생성할 수 있다.
+
+```
+var tabMenu1 = new TabMenu("#tabMenu1");
+var tabMenu2 = new TabMenu("#tabMenu2");
+```
+
+#### 단점 : 인스턴스를 만들때마다 메서드가 중복되서 생성됨
+
+인스턴스를 생성할때마다 메서드도 독립적으로 생성되어 각각 메모리를 차지함<br>
+그래서 실무에서 많이 사용하지 않음
+
+```
+var tabMenu1 = new TabMenu("#tabMenu1");
+var tabMenu2 = new TabMenu("#tabMenu2");
+...
+
+//같은 내용의 메서드가 메모리에 중복되서 생성 됨
+tabMenu1.init(); 
+tabMenu1.initEvent(); 
+tabMenu1.setSelectItem();
+...
+
+tabMenu2.init();
+tabMenu1.initEvent(); 
+tabMenu1.setSelectItem();
+...
+```

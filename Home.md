@@ -18,7 +18,8 @@
 ### Chapter 01 : 자바스크립트 클래스 기초
 
 * [Part 1 : 클래스 소개, 용어 정리, 객체 리터럴 방식 클래스 만들기](https://github.com/pollyjean/learnjavascript/wiki/%5BPollyjean%5D-Class-Part-Chapter-01-:-%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%ED%81%B4%EB%9E%98%EC%8A%A4-%EA%B8%B0%EC%B4%88)
-*
+* [Part 2 : 함수 방식 클래스 만들기](https://github.com/pollyjean/learnjavascript/wiki/CHAPTER01-%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%ED%81%B4%EB%9E%98%EC%8A%A4-%EA%B8%B0%EC%B4%88---Lesson04-%ED%95%A8%EC%88%98-%EB%B0%A9%EC%8B%9D%EC%9C%BC%EB%A1%9C-%ED%81%B4%EB%9E%98%EC%8A%A4-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+* [
 
 ---
 

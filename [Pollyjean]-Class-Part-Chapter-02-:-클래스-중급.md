@@ -41,7 +41,7 @@ function outer() {
   this.data = 20; // this 는 window를 가르킴, window.data에 20이 저장됨
   data = 30; // 함수 내부에 선언된 적이 없으므로 window.data에 30이 저장됨
   
-  console.log('data = ' + data); // window.data
+  console.log('data = ' + data); // 내부에 없으므로 window.data
   console.log('this.data = ' + this.data); // this.data == window.data
   console.log('window.data = ' + window.data); // window.data
 }
@@ -61,7 +61,7 @@ function outer() {
     this.data = 20; // this 는 window를 가르킴, window.data에 20이 저장됨
     data = 30; // 함수 내부에 선언된 적이 없으므로 window.data에 30이 저장됨
   
-    console.log('data = ' + data); // window.data
+    console.log('data = ' + data); // 내부에 없으므로 window.data
     console.log('this.data = ' + this.data); // this.data == window.data
     console.log('window.data = ' + window.data); // window.data
   }

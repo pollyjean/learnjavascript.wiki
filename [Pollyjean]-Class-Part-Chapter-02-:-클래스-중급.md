@@ -65,6 +65,7 @@ function outer() {
     console.log('this.data = ' + this.data);
     console.log('window.data = ' + window.data);
   }
+  inner();
 }
 
 outer();

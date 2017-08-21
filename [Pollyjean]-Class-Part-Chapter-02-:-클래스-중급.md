@@ -35,11 +35,11 @@ my1.method1();
 전역 객체인 window 가 저장
 
 ```
-var data = 10;
+var data = 10; // 전역 변수가 선언 window.data 되고 초기값 10이 저장 됨
 
 function outer() {
-  this.data = 20;
-  data = 30;
+  this.data = 20; // this 는 window를 가르킴, 20이 저장됨
+  data = 30; // 함수 내부에 선언된 적이 없으므로 window.data에 30이 저장됨
   
   console.log('data = ' + data);
   console.log('this.data = ' + this.data);
@@ -54,12 +54,12 @@ outer();
 역시 전역 객체인 window가 저장
 
 ```
-var data = 10;
+var data = 10; // 전역 변수가 선언 window.data 되고 초기값 10이 저장 됨
 
 function outer() {
   function inner() {
-    this.data = 20;
-    data = 30;
+    this.data = 20; // this 는 window를 가르킴, 20이 저장됨
+    data = 30; // 함수 내부에 선언된 적이 없으므로 window.data에 30이 저장됨
   
     console.log('data = ' + data);
     console.log('this.data = ' + this.data);

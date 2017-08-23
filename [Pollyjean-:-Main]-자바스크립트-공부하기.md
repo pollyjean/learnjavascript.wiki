@@ -18,4 +18,4 @@
 
 ### Chapter 02 : [클래스 중급](https://github.com/pollyjean/learnjavascript/wiki/%5BPollyjean%5D-Class-Part-Chapter-02-:-%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%A4%91%EA%B8%89)
 
-### Chapter 03 : 플러그인 만들기
+### Chapter 03 : jQuery 플러그인 제작

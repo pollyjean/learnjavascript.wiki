@@ -158,12 +158,29 @@ my1.method1();
 var userName = "세탁기";
 
 function User(name) {
-  this.userName = name; // 함수랑 별다를바 없으니 this는 window 객체가 저장 됨, 즉 window 객체가 바뀐다.
+  this.userName = name;
 }
 
-User("냉장고");
-console.log("userName = " + userName);
+User("냉장고"); // 함수랑 별다를바 없으니 this는 window 객체가 저장 됨, 즉 window 객체가 바뀐다.
+console.log("userName = " + userName); // userName은 "냉장고" 가 됨
 ```
 
 ### new 함수호출()
+
+new로 새로운 인스턴스를 만들어내면 인스턴스 객체로 작동한다
+
+```
+var userName = "세탁기";
+
+function User(name) {
+  this.userName = name; 
+}
+
+var user = new User("냉장고"); // new 로 인스턴스를 생성했으므로 클래스 객체, this는 인스턴스 내부 프로퍼티가 됨
+console.log("userName = " + userName); // userName은 바뀌지 않고 "세탁기" 가 됨
+```
+
+---
+
+## Lesson 03 : 함수 단위 코딩 vs. 클래스 단위 코딩
 

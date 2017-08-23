@@ -220,13 +220,19 @@ instance1.method1("Value2");
 
 ```
 // 만드는 방법
-function Classname() { ... }
-Classname.prop1 = value1;
-Classname.method1 = function(){}
+function Classname() { }
+Classname.version = "1.0";
+Classname.getInfo = function(){
+  var info = {
+    name : "냉장고",
+    year : 2016
+  }
+  return info;
+}
 
 // 사용
-Classname.prop1;
-Classname.method1();
+Classname.version;
+Classname.getInfo();
 ```
 
 #### 용도

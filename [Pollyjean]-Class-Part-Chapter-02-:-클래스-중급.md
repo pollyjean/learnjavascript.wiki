@@ -111,3 +111,59 @@ MyClass.prototype.method1 = function() {
 var my1 = new MyClass;
 my1.method1();
 ```
+
+### 메서드 내부의 중첩 함수에서의 this
+
+메서드 내부의 중첩함수에서는 window 객체가 저장
+
+```
+var data = 10;  // 전역 변수가 선언 window.data 되고 초기값 10이 저장됨
+function MyClass(){
+  this.data = 0; // 객체의 프로퍼티로 this는 자기 자신이 됨
+}
+
+MyClass.prototype.method1 = function() {
+ function inner() {
+   this.data = 20; // 클래스 내부의 함수는 window.data 에 20 저장
+   data = 30 // 내부에는 없으므로 외부의 전역 변수 window.data 에 30 저장
+
+   console.log('data = ' + data); // 내부에 없으므로 window.data
+   console.log('this.data = ' + this.data); // this가 window를 저장하므로 window.data
+   console.log('window.data = ' + window.data); // window.data
+ }
+ inner();
+}
+
+var my1 = new MyClass;
+my1.method1();
+```
+
+### this 정리 
+
+* 일반 함수에서 this : window 객체
+* 중첩 함수에서 this : window 객체
+* 이벤트에서 this : 이벤트 발생 객체
+* 메서드에서 this : 메서드를 호출한 객체
+* 메서드 내부의 중첩 함수에서 this : window 객체
+
+---
+
+## Lesson 02 : 일반적인 함수호출() vs. new 함수호출()
+
+### 일반적인 함수호출()
+
+함수랑 클래스가 모양은 같으므로 그냥 함수처럼 부르면 함수처럼 작동한다.
+
+```
+var userName = "세탁기";
+
+function User(name) {
+  this.userName = name; // 함수랑 별다를바 없으니 this는 window 객체가 저장 됨, 즉 window 객체가 바뀐다.
+}
+
+User("냉장고");
+console.log("userName = " + userName);
+```
+
+### new 함수호출()
+

@@ -70,3 +70,21 @@ function outer() {
 
 outer();
 ```
+
+### 이벤트 리스너의 this
+
+이벤트 리스너(함수)에서 this 는 객체 자신이 저장
+
+```
+var data = 10;
+$(document).ready(function(){
+  $('#btn').click(function(){
+    this.data = 20;
+    data = 30;
+
+    console.log('data = ' + data); // 
+    console.log('this.data = ' + this.data); // 
+    console.log('window.data = ' + window.data); // window.data
+  });
+});
+```

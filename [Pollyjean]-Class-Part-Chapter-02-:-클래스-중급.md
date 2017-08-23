@@ -88,3 +88,26 @@ $(document).ready(function(){
   });
 });
 ```
+
+### 메서드에서 this
+
+
+
+```
+var data = 10; 
+function MyClass(){
+  this.data = 0; 
+}
+
+MyClass.prototype.method1 = function() {
+ this.data = 20;
+ data = 30
+
+ console.log('data = ' + data); // 내부에 없으므로 window.data
+ console.log('this.data = ' + this.data); // this.data == window.data
+ console.log('window.data = ' + window.data); // window.data
+}
+
+var my1 = new MyClass;
+my1.method1();
+```

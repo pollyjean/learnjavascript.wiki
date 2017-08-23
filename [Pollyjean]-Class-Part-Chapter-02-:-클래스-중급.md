@@ -91,20 +91,20 @@ $(document).ready(function(){
 
 ### 메서드에서 this
 
-
+클래스 메서드의 this는 객체 자신이 저정
 
 ```
-var data = 10; 
+var data = 10;  // 전역 변수가 선언 window.data 되고 초기값 10이 저장됨
 function MyClass(){
-  this.data = 0; 
+  this.data = 0; // 객체의 프로퍼티로 this는 자기 자신이 됨
 }
 
 MyClass.prototype.method1 = function() {
- this.data = 20;
- data = 30
+ this.data = 20; // 객체 프로퍼티 값이 20이 됨
+ data = 30 // 내부에는 없으므로 외부의 전역 변수 window.data 에 30 저장
 
  console.log('data = ' + data); // 내부에 없으므로 window.data
- console.log('this.data = ' + this.data); // this.data == window.data
+ console.log('this.data = ' + this.data); // 
  console.log('window.data = ' + window.data); // window.data
 }
 

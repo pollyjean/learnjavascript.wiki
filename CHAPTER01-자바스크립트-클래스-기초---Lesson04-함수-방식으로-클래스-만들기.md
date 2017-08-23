@@ -110,7 +110,7 @@ var 인스턴스1 = new 클래스 이름();
 book3_ch1_lesson04_ex02_탭메뉴를 함수 방식 클래스.zip 참고<br>
 <a href="https://jsfiddle.net/jg54otjq/">미션02</a> 계산기를 클래스로 만들기 <br>
 book3_ch1_mission_02_계산기를_클래스로만들기_v1.zip 참고<br>
-<a href="">미션03</a> 심플 갤러리를 클래스로 만들기
+<a href="">미션04</a> 
 
 
 

@@ -91,7 +91,7 @@ $(document).ready(function(){
 
 ### 메서드에서 this
 
-클래스 메서드의 this는 객체 자신이 저정
+클래스 메서드의 this는 객체 자신이 저장
 
 ```
 var data = 10;  // 전역 변수가 선언 window.data 되고 초기값 10이 저장됨
@@ -104,7 +104,7 @@ MyClass.prototype.method1 = function() {
  data = 30 // 내부에는 없으므로 외부의 전역 변수 window.data 에 30 저장
 
  console.log('data = ' + data); // 내부에 없으므로 window.data
- console.log('this.data = ' + this.data); // 
+ console.log('this.data = ' + this.data); // 객체의 this 프로퍼티 data 값 20
  console.log('window.data = ' + window.data); // window.data
 }
 

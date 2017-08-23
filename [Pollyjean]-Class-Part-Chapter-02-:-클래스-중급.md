@@ -273,3 +273,16 @@ class라는 문법이 없는 것 처럼.
 ### 자바스크립트에서 패키지
 
 패키지스럽게 흉내 낼 수 있다.
+
+#### 문법
+
+```
+var packageName = {};
+```
+
+```
+var packageName = new Object();
+
+packageName.className = function(){
+};
+```

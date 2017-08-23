@@ -242,6 +242,8 @@ Classname.getInfo().name;
 도구로 사용하는 유틸리티 기능, 내부 데이터에 영향을 주지 않는 독립적인 기능을 담을 때<br>
 [jQuery 유틸리티](http://api.jquery.com/category/utilities/)가 대표적
 
+예) [jQuery.each](http://api.jquery.com/jQuery.each/)
+
 ```
 // 자바스크립트 코어 라이브러리의 Math
 Math.floor(Math.random()*10); // 1~10 랜덤

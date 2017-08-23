@@ -286,3 +286,28 @@ var packageName = new Object();
 packageName.className = function(){
 };
 ```
+
+#### 예제
+
+```
+// utils 그룹
+var com = {}
+com.utils = {}
+com.utils.String = function()
+com.utils.Format = function()
+...
+
+// 인스턴스 생성
+var myStr = new com.utils.String();
+
+// ui 그룹
+var com = {}
+com.ui = {}
+com.ui.Tab = function()
+com.ui.Slider = function()
+...
+
+// 인스턴스 생성
+var mySlider = new com.ui.Slider();
+
+```

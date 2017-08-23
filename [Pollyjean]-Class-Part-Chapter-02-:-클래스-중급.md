@@ -207,7 +207,7 @@ console.log("userName = " + userName); // userName은 바뀌지 않고 "세탁�
 
 ### 인스턴스 프로퍼티와 메서드
 
-인스턴스로 생성(new로 생성) 해서 만든 프로퍼티와 메서드
+인스턴스로 생성(new로 생성) 해서 만든 프로퍼티와 메서드, 일반적으로 사용, 객체의 상태정보 등을 담을 때 사용
 
 ```
 var instance1 = new Classname("Value1");

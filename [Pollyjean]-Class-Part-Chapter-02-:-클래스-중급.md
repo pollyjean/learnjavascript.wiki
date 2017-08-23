@@ -204,3 +204,34 @@ console.log("userName = " + userName); // userName은 바뀌지 않고 "세탁�
 ---
 
 ## Lesson 04 : 인스턴스 프로퍼티와 메서드 vs. 클래스 프로퍼티와 메서드
+
+### 인스턴스 프로퍼티와 메서드
+
+인스턴스로 생성(new로 생성) 해서 만든 프로퍼티와 메서드
+
+```
+var instance1 = new Classname("Value1");
+instance1.method1("Value2");
+```
+
+### 클래스 프로퍼티와 메서드
+
+클래스에서 바로 사용하는 프로퍼티와 메서드
+
+```
+// 만드는 방법
+function Classname() { ... }
+Classname.prop1 = value1;
+Classname.method1 = function(){}
+
+// 사용
+Classname.prop1;
+Classname.method1();
+```
+
+#### 용도
+
+도구로 사용하는 유틸리티 기능, 내부 데이터에 영향을 주지 않는 독립적인 기능을 담을 때
+
+```
+```

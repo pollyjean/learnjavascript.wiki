@@ -239,7 +239,16 @@ Classname.getInfo().name;
 
 #### 용도
 
-도구로 사용하는 유틸리티 기능, 내부 데이터에 영향을 주지 않는 독립적인 기능을 담을 때
+도구로 사용하는 유틸리티 기능, 내부 데이터에 영향을 주지 않는 독립적인 기능을 담을 때<br>
+[jQuery 유틸리티](http://api.jquery.com/category/utilities/)가 대표적
 
 ```
+// 자바스크립트 코어 라이브러리의 Math
+Math.floor(Math.random()*10); // 1~10 랜덤
+Math.max(10,20); // 두 숫자 중 큰 값
+
+// jQuery 라이브러리 유틸리티
+var data = "   1234 "
+var result = jQuery.trim(data);
+console.log(result);
 ```

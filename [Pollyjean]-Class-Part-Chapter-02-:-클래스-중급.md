@@ -220,7 +220,8 @@ instance1.method1("Value2");
 
 ```
 // 만드는 방법
-function Classname() { }
+function Classname() { //...
+}
 Classname.version = "1.0";
 Classname.getInfo = function(){
   var info = {
@@ -233,6 +234,7 @@ Classname.getInfo = function(){
 // 사용
 Classname.version;
 Classname.getInfo();
+Classname.getInfo().name;
 ```
 
 #### 용도

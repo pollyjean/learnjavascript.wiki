@@ -76,15 +76,15 @@ outer();
 이벤트 리스너(함수)에서 this 는 객체 자신이 저장
 
 ```
-var data = 10;
+var data = 10;  // 전역 변수가 선언 window.data 되고 초기값 10이 저장됨
 $(document).ready(function(){
   $('#btn').click(function(){
-    this.data = 20;
-    data = 30;
+    this.data = 20; // 이벤트를 발생시킨 객체가 this, 클릭 객체의 프로퍼티 data에 20이 저장
+    data = 30; // 전역변수에 window.data 30이 저장됨
 
-    console.log('data = ' + data); // 
-    console.log('this.data = ' + this.data); // 
-    console.log('window.data = ' + window.data); // window.data
+    console.log('data = ' + data); // window.data = 30
+    console.log('this.data = ' + this.data); // 클릭 객체의 프로퍼티 data 값이므로 20
+    console.log('window.data = ' + window.data); // window.data = 30
   });
 });
 ```
